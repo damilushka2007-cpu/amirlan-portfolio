@@ -1,0 +1,35 @@
+SHA-256 bff1e361c7398899240ef3ec61da98f306856f1b964345d936e6b873e567863a  site/assets/css/site.css
+SHA-256 8a2d9a3929a585e85171dafbf5f500135c7c4b73bd968b06db511363947f5031  site/assets/img/portrait-360.webp
+SHA-256 21b8cfc896dd5bd00be1fd1899679211be88c5bdd87a113d34f70fd9a7cef6a9  site/assets/img/portrait-720.webp
+SHA-256 91eface46a6392a94605f0dc010fd704e2c13401ec9c4d7ad31b00ace84565b7  site/assets/js/locale.js
+SHA-256 85db6629f5f1cbba31aa8ba1435fab3385a8bd1cce0f5a01285f0e3454c80d46  site/en/index.html
+SHA-256 f1927638cdc28ff70425042546182474b51d879cd4be75ff01cb823083fa1a49  site/favicon.ico
+SHA-256 57ad18416e252e256f5960192bb2371dda68539bf38b19de5b6c13bd942c8997  site/index.html
+SHA-256 fefbcd10d6be1a5e5ce7f332706fc55c458c9717de8524b5f43947e549cd2e0c  site/ru/index.html
+kk: zero forms or visitor input controls.
+kk: 59 direct inventory keys and 4 split equivalents (CI-16/17/21/22); 5 projects, 6 asset references, valid IDs, exact professional links, UTF-8 and local alternate metadata.
+ru: zero forms or visitor input controls.
+ru: 59 direct inventory keys and 4 split equivalents (CI-16/17/21/22); 5 projects, 6 asset references, valid IDs, exact professional links, UTF-8 and local alternate metadata.
+en: zero forms or visitor input controls.
+en: 59 direct inventory keys and 4 split equivalents (CI-16/17/21/22); 5 projects, 6 asset references, valid IDs, exact professional links, UTF-8 and local alternate metadata.
+First snapshot SHA-256 ca64aae8d56ebcd39f38f3c4346af767e4efe5fcf1e81e4e90a3abce6722b5ed
+portrait-360.webp: 19816 bytes; RIFF chunks ['VP8 ']; no EXIF, XMP or ICC chunks.
+portrait-720.webp: 64428 bytes; RIFF chunks ['VP8 ']; no EXIF, XMP or ICC chunks.
+Secret signatures: 38 current and archived text entries; 0 candidate matches.
+Public root file allowlist: 8 files.
+Withheld snapshot public files: assets/css/site.css, assets/js/locale.js, en/index.html, index.html, ru/index.html
+snapshot: all 3 locale routes and retained assets served from isolated copy, no build.
+current: all 3 locale routes and retained assets served from isolated copy, no build.
+Repository commits reachable from refs: 0
+Contrast main text on navy: 17.03:1, minimum 4.5:1
+Contrast secondary text on panel: 9.91:1, minimum 4.5:1
+Contrast primary link on navy: 10.26:1, minimum 4.5:1
+Contrast accent text on award gradient endpoint: 8.76:1, minimum 4.5:1
+Contrast secondary text on award gradient endpoint: 9.57:1, minimum 4.5:1
+Contrast hero text on conservative grid composite: 9.46:1, minimum 3.0:1
+Contrast hero accent on conservative grid composite: 5.70:1, minimum 3.0:1
+Contrast hero paragraph on conservative grid composite: 6.22:1, minimum 4.5:1
+Contrast button label on accent: 10.26:1, minimum 4.5:1
+Contrast outlined button text: 9.23:1, minimum 4.5:1
+Contrast focus outline on header: 12.07:1, minimum 3.0:1
+Contrast outline border on panel: 4.30:1, minimum 3.0:1

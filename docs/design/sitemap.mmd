@@ -1,0 +1,34 @@
+flowchart LR
+    accTitle: Portfolio sitemap
+    accDescr: Three localized entry pages share six main anchors and a privacy footer. The project and professional links use external destinations only when cleared.
+
+    KK["Kazakh<br/>/"]
+    RU["Russian<br/>/ru/"]
+    EN["English<br/>/en/"]
+    KK --> Page
+    RU --> Page
+    EN --> Page
+    Page["Shared layout<br/>in each locale"]
+    Page --> Header["Header<br/>Menu, languages, skip link"]
+    Page --> Main
+    Page --> Privacy["Privacy footer<br/>#privacy"]
+    Main["Main<br/>#main-content"]
+
+    Main --> Home["Introduction<br/>#home"]
+    Main --> About["About<br/>#about"]
+    Main --> Education["Education timeline<br/>#education"]
+    Main --> Projects["Projects<br/>#projects"]
+    Main --> Future["Future plans<br/>#future"]
+    Main --> Contact["Professional contacts<br/>#contact"]
+
+    About --> Hobbies["Hobbies<br/>#hobbies"]
+    About --> Awards["Achievements<br/>#achievements"]
+    About --> Activities["Extracurricular activities<br/>#activities"]
+    Education --> Subjects["Selected academic subjects<br/>#subjects"]
+    Education --> Skills["Skills<br/>#skills"]
+    Projects --> Cards["Five project cards"]
+    Contact --> GitHub["GitHub"]
+    Contact --> LinkedIn["LinkedIn"]
+
+    %% The header switches to the other locales. The explicit Kazakh selector
+    %% uses /?lang=kk. Contact also links to #privacy.

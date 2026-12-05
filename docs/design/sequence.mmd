@@ -1,0 +1,41 @@
+sequenceDiagram
+    accTitle: Language switching and preference restoration
+    accDescr: The browser requests a static locale page. Enhancement restores a valid preference on fresh bare-root visits and saves explicit switches while preserving supported fragments. Navigation also works without JavaScript.
+    actor Visitor
+    participant Browser
+    participant Host as InfinityFree static hosting
+    participant Locale as Locale enhancement
+    participant Storage as Browser localStorage
+
+    Visitor->>Browser: Open a portfolio URL
+    Browser->>Host: Request static document over HTTPS
+    Host-->>Browser: Return requested UTF-8 HTML and locale metadata
+
+    opt JavaScript available on a fresh bare-root entry
+        Browser->>Locale: Check URL and navigation type
+        Locale->>Storage: Try to read amirlan-portfolio.locale
+        Storage-->>Locale: Locale code, missing value, or failure
+        alt Saved code is ru or en
+            Locale->>Browser: Replace history entry with fixed locale URL
+            Browser->>Host: Request selected locale document
+            Host-->>Browser: Return localized HTML and metadata
+        else Default, invalid value, or storage unavailable
+            Locale-->>Browser: Keep the Kazakh document
+        end
+    end
+
+    Browser-->>Visitor: Show content and identify current language
+    Visitor->>Browser: Activate another language link
+    alt Enhancement available for an ordinary activation
+        Browser->>Locale: Pass selected locale and current fragment
+        Locale->>Locale: Resolve route and allowed fragment
+        Locale->>Storage: Try to save kk, ru, or en
+        Storage-->>Locale: Saved or storage unavailable
+        Locale-->>Browser: Navigate to resolved URL with history
+    else Script unavailable or activation uses native new-tab behavior
+        Browser->>Browser: Follow native link
+    end
+    Browser->>Host: Request locale document through native navigation
+    Host-->>Browser: Return localized HTML and metadata
+    Browser-->>Visitor: Show target locale and section
+    %% Explicit URLs, reload and history remain authoritative.

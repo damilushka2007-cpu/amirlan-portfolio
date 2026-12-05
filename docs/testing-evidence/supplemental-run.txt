@@ -1,0 +1,102 @@
+{
+  "browser": "158.0.8127.108",
+  "snapshot": {
+    "loads": [
+      {
+        "locale": "kk",
+        "heading": "Amirlan Akhmetzhan",
+        "photoCount": 0,
+        "portraitElements": 0
+      },
+      {
+        "locale": "ru",
+        "heading": "Amirlan Akhmetzhan",
+        "photoCount": 0,
+        "portraitElements": 0
+      },
+      {
+        "locale": "en",
+        "heading": "Amirlan Akhmetzhan",
+        "photoCount": 0,
+        "portraitElements": 0
+      }
+    ],
+    "traffic": [
+      "/snapshot/",
+      "/snapshot/assets/css/site.css",
+      "/snapshot/assets/js/locale.js",
+      "/snapshot/ru/",
+      "/snapshot/assets/css/site.css",
+      "/snapshot/assets/js/locale.js",
+      "/snapshot/en/",
+      "/snapshot/assets/css/site.css",
+      "/snapshot/assets/js/locale.js",
+      "/current/",
+      "/current/assets/css/site.css",
+      "/current/assets/js/locale.js",
+      "/current/assets/img/portrait-360.webp",
+      "/damilushka2007-cpu",
+      "/current/",
+      "/current/assets/css/site.css",
+      "/current/assets/js/locale.js",
+      "/current/assets/img/portrait-360.webp",
+      "/in/akhmetzhan-amirlan-20152a452",
+      "/current/ru/",
+      "/current/assets/css/site.css",
+      "/current/assets/js/locale.js",
+      "/current/assets/img/portrait-360.webp",
+      "/damilushka2007-cpu",
+      "/current/ru/",
+      "/current/assets/css/site.css",
+      "/current/assets/js/locale.js",
+      "/current/assets/img/portrait-360.webp",
+      "/in/akhmetzhan-amirlan-20152a452",
+      "/current/en/",
+      "/current/assets/css/site.css",
+      "/current/assets/js/locale.js",
+      "/current/assets/img/portrait-360.webp",
+      "/damilushka2007-cpu",
+      "/current/en/",
+      "/current/assets/css/site.css",
+      "/current/assets/js/locale.js",
+      "/current/assets/img/portrait-360.webp",
+      "/in/akhmetzhan-amirlan-20152a452"
+    ],
+    "screenshot": "screenshots/kk-portrait-withheld.png"
+  },
+  "outboundClickRouting": {
+    "realBrowserClicks": [
+      {
+        "locale": "http://127.0.0.1:30295/current/#contact",
+        "url": "https://github.com/damilushka2007-cpu",
+        "method": "GET"
+      },
+      {
+        "locale": "http://127.0.0.1:30295/current/#contact",
+        "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+        "method": "GET"
+      },
+      {
+        "locale": "http://127.0.0.1:30295/current/ru/#contact",
+        "url": "https://github.com/damilushka2007-cpu",
+        "method": "GET"
+      },
+      {
+        "locale": "http://127.0.0.1:30295/current/ru/#contact",
+        "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+        "method": "GET"
+      },
+      {
+        "locale": "http://127.0.0.1:30295/current/en/#contact",
+        "url": "https://github.com/damilushka2007-cpu",
+        "method": "GET"
+      },
+      {
+        "locale": "http://127.0.0.1:30295/current/en/#contact",
+        "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+        "method": "GET"
+      }
+    ],
+    "network": "Both exact external URLs were intercepted locally. Live HTTP responses are recorded in profile-probes.txt."
+  }
+}

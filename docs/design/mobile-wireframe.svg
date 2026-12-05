@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="3310" viewBox="0 0 390 3310" role="img" aria-labelledby="wireframe-title wireframe-description">
+  <title id="wireframe-title">Amirlan Portfolio mobile wireframe</title>
+  <desc id="wireframe-description">A 390-pixel single-column layout with a wrapping header, visible language links, the introduction and optional portrait, About, education and skills, five stacked project cards, future plans, contacts, and privacy.</desc>
+  <style>
+    .canvas { fill: #0B1020; }
+    .panel { fill: #151D32; stroke: #39435C; }
+    .outline { fill: none; stroke: #8677BE; }
+    .rule { fill: none; stroke: #39435C; }
+    .accent-rule { fill: none; stroke: #8677BE; }
+    .ink { fill: #F3F2FA; font-family: "Segoe UI", Arial, sans-serif; }
+    .serif { fill: #F3F2FA; font-family: Georgia, serif; font-weight: 400; }
+    .muted { fill: #BFC7DD; font-family: "Segoe UI", Arial, sans-serif; }
+    .accent { fill: #C4B5FD; font-family: "Segoe UI", Arial, sans-serif; }
+    .action-label { fill: #0B1020; font-family: "Segoe UI", Arial, sans-serif; font-weight: 600; }
+    .strong { font-weight: 600; }
+    .center { text-anchor: middle; }
+    .link { text-decoration: underline; }
+  </style>
+  <rect class="canvas" width="390" height="3310"/>
+
+  <g id="header" aria-label="Site identity, section navigation and language selector">
+    <title>The Skip to main content link appears on keyboard focus</title>
+    <text class="ink strong" x="24" y="40" font-size="20">Amirlan Akhmetzhan</text>
+    <g id="primary-navigation" class="ink" font-size="15">
+      <text x="24" y="88">Home</text>
+      <text x="138" y="88">About</text>
+      <text x="253" y="88">Education</text>
+      <text x="24" y="133">Projects</text>
+      <text x="138" y="133">Future Plans</text>
+      <text x="253" y="133">Contact</text>
+    </g>
+    <g id="languages" class="center" font-size="15">
+      <rect class="outline" x="247" y="153" width="95" height="44" rx="5"/>
+      <text class="muted" x="62" y="181">Қазақша</text>
+      <text class="muted" x="178" y="181">Русский</text>
+      <text class="accent strong" x="294" y="181">English</text>
+    </g>
+    <path class="rule" d="M24 214H366"/>
+  </g>
+
+  <g id="main-content">
+    <g id="home">
+      <text class="serif" x="24" y="305" font-size="51">
+        <tspan x="24">Amirlan</tspan><tspan x="24" dy="57">Akhmetzhan</tspan>
+      </text>
+      <text class="muted" x="24" y="410" font-size="19">
+        <tspan x="24">Second-year Information Systems</tspan><tspan x="24" dy="27">student at KBTU.</tspan>
+      </text>
+      <rect x="24" y="463" width="148" height="47" rx="5" fill="#C4B5FD"/>
+      <text class="action-label center" x="98" y="493" font-size="16">View projects</text>
+      <g id="optional-portrait">
+        <rect class="panel" x="24" y="534" width="342" height="256" rx="9"/>
+        <rect class="outline" x="37" y="547" width="316" height="230" rx="6" stroke-dasharray="5 6"/>
+        <path class="accent-rule" d="M37 547l316 230M353 547L37 777" opacity=".4"/>
+        <rect class="canvas" x="77" y="629" width="236" height="67" rx="6"/>
+        <text class="ink strong center" x="195" y="656" font-size="17">Portrait area</text>
+        <text class="muted center" x="195" y="680" font-size="15">Shown only after approval</text>
+      </g>
+    </g>
+    <path class="rule" d="M24 824H366"/>
+
+    <g id="about">
+      <text class="serif" x="24" y="878" font-size="35">About</text>
+      <g id="hobbies">
+        <text class="ink strong" x="24" y="922" font-size="18">Hobbies</text>
+        <text class="muted" x="24" y="952" font-size="16">Basketball, reading books, and vibe coding.</text>
+      </g>
+      <g id="achievements">
+        <text class="ink strong" x="24" y="1004" font-size="18">Achievements</text>
+        <rect class="panel" x="24" y="1024" width="342" height="69" rx="7"/>
+        <text class="accent strong" x="41" y="1053" font-size="16">First place</text>
+        <text class="muted" x="41" y="1078" font-size="16">Hackathon</text>
+        <rect class="panel" x="24" y="1103" width="342" height="69" rx="7"/>
+        <text class="accent strong" x="41" y="1132" font-size="16">Third place</text>
+        <text class="muted" x="41" y="1157" font-size="16">Environmental project competition</text>
+      </g>
+      <g id="activities">
+        <text class="ink strong" x="24" y="1219" font-size="18">Extracurricular activities</text>
+        <text class="muted" x="24" y="1248" font-size="16">
+          <tspan x="24">Hackathon participation</tspan><tspan x="24" dy="26">Environmental project competition</tspan>
+        </text>
+      </g>
+    </g>
+    <path class="rule" d="M24 1318H366"/>
+
+    <g id="education">
+      <text class="serif" x="24" y="1373" font-size="35">Education</text>
+      <g id="education-timeline">
+        <path class="accent-rule" d="M31 1410v142" stroke-width="2"/>
+        <circle cx="31" cy="1426" r="5" fill="#C4B5FD"/>
+        <circle cx="31" cy="1514" r="5" fill="#0B1020" stroke="#C4B5FD" stroke-width="2"/>
+        <text class="ink strong" x="51" y="1432" font-size="17">Kazakh-British Technical University</text>
+        <text class="muted" x="51" y="1461" font-size="16">Information Systems · Second year</text>
+        <text class="ink strong" x="51" y="1520" font-size="17">School-Lyceum No. 92</text>
+        <text class="muted" x="51" y="1548" font-size="16">Previous education</text>
+      </g>
+      <g id="subjects">
+        <text class="ink strong" x="24" y="1602" font-size="18">Selected academic subjects</text>
+        <text class="muted" x="24" y="1632" font-size="16">Learning areas explored through projects.</text>
+        <text class="ink" x="24" y="1664" font-size="16">
+          <tspan x="24">Information systems design</tspan><tspan x="24" dy="25">Data organization and tracking</tspan><tspan x="24" dy="25">Interactive design and prototyping</tspan>
+        </text>
+      </g>
+      <g id="skills">
+        <text class="ink strong" x="24" y="1767" font-size="18">Skills</text>
+        <text class="muted" x="24" y="1797" font-size="16">
+          <tspan x="24">User flows · Data organization</tspan><tspan x="24" dy="25">Interactive prototyping</tspan>
+        </text>
+        <text class="accent link" x="24" y="1860" font-size="16">View projects</text>
+      </g>
+    </g>
+    <path class="rule" d="M24 1900H366"/>
+
+    <g id="projects">
+      <text class="serif" x="24" y="1953" font-size="35">Projects</text>
+      <text class="muted" x="24" y="1983" font-size="16">Selected academic projects.</text>
+      <g id="project-smart-campus">
+        <rect class="panel" x="24" y="2006" width="342" height="124" rx="8"/>
+        <text class="ink strong" x="40" y="2039" font-size="18">
+          <tspan x="40">Smart Campus Room</tspan><tspan x="40" dy="24">Availability Checker</tspan>
+        </text>
+        <text class="muted" x="40" y="2101" font-size="15">Check which campus rooms are available.</text>
+      </g>
+      <g id="project-gym">
+        <rect class="panel" x="24" y="2142" width="342" height="103" rx="8"/>
+        <text class="ink strong" x="40" y="2176" font-size="18">Gym Booking System</text>
+        <text class="muted" x="40" y="2211" font-size="15">Book places in gym sessions.</text>
+      </g>
+      <g id="project-expenses">
+        <rect class="panel" x="24" y="2257" width="342" height="103" rx="8"/>
+        <text class="ink strong" x="40" y="2291" font-size="18">Expense Tracker</text>
+        <text class="muted" x="40" y="2326" font-size="15">Record and track expenses.</text>
+      </g>
+      <g id="project-botai">
+        <rect class="panel" x="24" y="2372" width="342" height="103" rx="8"/>
+        <text class="ink strong" x="40" y="2406" font-size="18">Botai 3D Virtual Tour</text>
+        <text class="muted" x="40" y="2441" font-size="15">Explore the Botai archaeological site.</text>
+      </g>
+      <g id="project-alem">
+        <rect class="panel" x="24" y="2487" width="342" height="114" rx="8"/>
+        <text class="ink strong" x="40" y="2521" font-size="18">ALEM Smartphone Concept</text>
+        <text class="muted" x="40" y="2556" font-size="15">
+          <tspan x="40">Present a concept for the</tspan><tspan x="40" dy="21">ALEM smartphone.</tspan>
+        </text>
+      </g>
+    </g>
+    <path class="rule" d="M24 2644H366"/>
+
+    <g id="future">
+      <text class="serif" x="24" y="2699" font-size="35">Future Plans</text>
+      <text class="muted" x="24" y="2732" font-size="16">My goal is to become an AI Developer.</text>
+    </g>
+    <g id="contact">
+      <text class="serif" x="24" y="2807" font-size="35">Contact</text>
+      <text class="muted" x="24" y="2840" font-size="16">
+        <tspan x="24">For professional enquiries,</tspan><tspan x="24" dy="24">contact me on LinkedIn.</tspan>
+      </text>
+      <rect class="outline" x="24" y="2883" width="161" height="45" rx="5"/>
+      <text class="accent strong center" x="104" y="2912" font-size="15">My LinkedIn profile</text>
+      <rect class="outline" x="196" y="2883" width="170" height="45" rx="5"/>
+      <text class="accent strong center" x="281" y="2912" font-size="15">My GitHub projects</text>
+      <text class="accent link" x="24" y="2966" font-size="16">Privacy</text>
+    </g>
+  </g>
+
+  <g id="privacy">
+    <path class="rule" d="M24 3021H366"/>
+    <text class="serif" x="24" y="3074" font-size="32">Privacy</text>
+    <text class="muted" x="24" y="3109" font-size="16">
+      <tspan x="24">Your language choice is saved in this</tspan>
+      <tspan x="24" dy="25">browser. This site uses no site-managed</tspan>
+      <tspan x="24" dy="25">analytics, cookies, or contact forms.</tspan>
+      <tspan x="24" dy="25">The hosting provider and linked services</tspan>
+      <tspan x="24" dy="25">may process technical data under their</tspan>
+      <tspan x="24" dy="25">own policies.</tspan>
+    </text>
+  </g>
+</svg>

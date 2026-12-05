@@ -1,0 +1,1743 @@
+{
+  "started": "2026-12-04T20:36:39.428Z",
+  "browsers": {
+    "Chrome": "158.0.8127.38",
+    "Edge": "158.0.4370.45"
+  },
+  "checks": [
+    {
+      "name": "TC-09/14 kk at 320px",
+      "status": "PASS",
+      "observed": {
+        "lang": "kk",
+        "viewport": 320,
+        "contentWidth": 320,
+        "scrollWidth": 320,
+        "projectCount": 5,
+        "awards": [
+          "Бірінші орын\nХакатон",
+          "Үшінші орын\nЭкологиялық жобалар байқауы"
+        ],
+        "headerLinks": [
+          [
+            "Басты бет",
+            "#home"
+          ],
+          [
+            "Мен туралы",
+            "#about"
+          ],
+          [
+            "Білім",
+            "#education"
+          ],
+          [
+            "Жобалар",
+            "#projects"
+          ],
+          [
+            "Болашақ жоспарлар",
+            "#future"
+          ],
+          [
+            "Байланыс",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Amirlan Akhmetzhan портреті",
+          "width": 271.625,
+          "height": 362.15625
+        },
+        "beyondViewport": [],
+        "screenshot": null,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 ru at 320px",
+      "status": "PASS",
+      "observed": {
+        "lang": "ru",
+        "viewport": 320,
+        "contentWidth": 320,
+        "scrollWidth": 320,
+        "projectCount": 5,
+        "awards": [
+          "Первое место\nХакатон",
+          "Третье место\nКонкурс экологических проектов"
+        ],
+        "headerLinks": [
+          [
+            "Главная",
+            "#home"
+          ],
+          [
+            "Обо мне",
+            "#about"
+          ],
+          [
+            "Образование",
+            "#education"
+          ],
+          [
+            "Проекты",
+            "#projects"
+          ],
+          [
+            "Планы на будущее",
+            "#future"
+          ],
+          [
+            "Контакты",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Портрет Amirlan Akhmetzhan",
+          "width": 271.625,
+          "height": 362.15625
+        },
+        "beyondViewport": [],
+        "screenshot": null,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/ru/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 en at 320px",
+      "status": "PASS",
+      "observed": {
+        "lang": "en",
+        "viewport": 320,
+        "contentWidth": 320,
+        "scrollWidth": 320,
+        "projectCount": 5,
+        "awards": [
+          "First place\nHackathon",
+          "Third place\nEnvironmental project competition"
+        ],
+        "headerLinks": [
+          [
+            "Home",
+            "#home"
+          ],
+          [
+            "About",
+            "#about"
+          ],
+          [
+            "Education",
+            "#education"
+          ],
+          [
+            "Projects",
+            "#projects"
+          ],
+          [
+            "Future Plans",
+            "#future"
+          ],
+          [
+            "Contact",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Portrait of Amirlan Akhmetzhan",
+          "width": 271.625,
+          "height": 362.15625
+        },
+        "beyondViewport": [],
+        "screenshot": null,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/en/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 kk at 390px",
+      "status": "PASS",
+      "observed": {
+        "lang": "kk",
+        "viewport": 390,
+        "contentWidth": 390,
+        "scrollWidth": 390,
+        "projectCount": 5,
+        "awards": [
+          "Бірінші орын\nХакатон",
+          "Үшінші орын\nЭкологиялық жобалар байқауы"
+        ],
+        "headerLinks": [
+          [
+            "Басты бет",
+            "#home"
+          ],
+          [
+            "Мен туралы",
+            "#about"
+          ],
+          [
+            "Білім",
+            "#education"
+          ],
+          [
+            "Жобалар",
+            "#projects"
+          ],
+          [
+            "Болашақ жоспарлар",
+            "#future"
+          ],
+          [
+            "Байланыс",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-720.webp",
+          "alt": "Amirlan Akhmetzhan портреті",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": "screenshots/kk-mobile.png",
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-720.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 ru at 390px",
+      "status": "PASS",
+      "observed": {
+        "lang": "ru",
+        "viewport": 390,
+        "contentWidth": 390,
+        "scrollWidth": 390,
+        "projectCount": 5,
+        "awards": [
+          "Первое место\nХакатон",
+          "Третье место\nКонкурс экологических проектов"
+        ],
+        "headerLinks": [
+          [
+            "Главная",
+            "#home"
+          ],
+          [
+            "Обо мне",
+            "#about"
+          ],
+          [
+            "Образование",
+            "#education"
+          ],
+          [
+            "Проекты",
+            "#projects"
+          ],
+          [
+            "Планы на будущее",
+            "#future"
+          ],
+          [
+            "Контакты",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-720.webp",
+          "alt": "Портрет Amirlan Akhmetzhan",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": "screenshots/ru-mobile.png",
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/ru/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-720.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 en at 390px",
+      "status": "PASS",
+      "observed": {
+        "lang": "en",
+        "viewport": 390,
+        "contentWidth": 390,
+        "scrollWidth": 390,
+        "projectCount": 5,
+        "awards": [
+          "First place\nHackathon",
+          "Third place\nEnvironmental project competition"
+        ],
+        "headerLinks": [
+          [
+            "Home",
+            "#home"
+          ],
+          [
+            "About",
+            "#about"
+          ],
+          [
+            "Education",
+            "#education"
+          ],
+          [
+            "Projects",
+            "#projects"
+          ],
+          [
+            "Future Plans",
+            "#future"
+          ],
+          [
+            "Contact",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-720.webp",
+          "alt": "Portrait of Amirlan Akhmetzhan",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": "screenshots/en-mobile.png",
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/en/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-720.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 kk at 768px",
+      "status": "PASS",
+      "observed": {
+        "lang": "kk",
+        "viewport": 768,
+        "contentWidth": 768,
+        "scrollWidth": 768,
+        "projectCount": 5,
+        "awards": [
+          "Бірінші орын\nХакатон",
+          "Үшінші орын\nЭкологиялық жобалар байқауы"
+        ],
+        "headerLinks": [
+          [
+            "Басты бет",
+            "#home"
+          ],
+          [
+            "Мен туралы",
+            "#about"
+          ],
+          [
+            "Білім",
+            "#education"
+          ],
+          [
+            "Жобалар",
+            "#projects"
+          ],
+          [
+            "Болашақ жоспарлар",
+            "#future"
+          ],
+          [
+            "Байланыс",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Amirlan Akhmetzhan портреті",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": null,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 ru at 768px",
+      "status": "PASS",
+      "observed": {
+        "lang": "ru",
+        "viewport": 768,
+        "contentWidth": 768,
+        "scrollWidth": 768,
+        "projectCount": 5,
+        "awards": [
+          "Первое место\nХакатон",
+          "Третье место\nКонкурс экологических проектов"
+        ],
+        "headerLinks": [
+          [
+            "Главная",
+            "#home"
+          ],
+          [
+            "Обо мне",
+            "#about"
+          ],
+          [
+            "Образование",
+            "#education"
+          ],
+          [
+            "Проекты",
+            "#projects"
+          ],
+          [
+            "Планы на будущее",
+            "#future"
+          ],
+          [
+            "Контакты",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Портрет Amirlan Akhmetzhan",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": null,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/ru/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 en at 768px",
+      "status": "PASS",
+      "observed": {
+        "lang": "en",
+        "viewport": 768,
+        "contentWidth": 768,
+        "scrollWidth": 768,
+        "projectCount": 5,
+        "awards": [
+          "First place\nHackathon",
+          "Third place\nEnvironmental project competition"
+        ],
+        "headerLinks": [
+          [
+            "Home",
+            "#home"
+          ],
+          [
+            "About",
+            "#about"
+          ],
+          [
+            "Education",
+            "#education"
+          ],
+          [
+            "Projects",
+            "#projects"
+          ],
+          [
+            "Future Plans",
+            "#future"
+          ],
+          [
+            "Contact",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Portrait of Amirlan Akhmetzhan",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": null,
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/en/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 kk at 1440px",
+      "status": "PASS",
+      "observed": {
+        "lang": "kk",
+        "viewport": 1440,
+        "contentWidth": 1440,
+        "scrollWidth": 1440,
+        "projectCount": 5,
+        "awards": [
+          "Бірінші орын\nХакатон",
+          "Үшінші орын\nЭкологиялық жобалар байқауы"
+        ],
+        "headerLinks": [
+          [
+            "Басты бет",
+            "#home"
+          ],
+          [
+            "Мен туралы",
+            "#about"
+          ],
+          [
+            "Білім",
+            "#education"
+          ],
+          [
+            "Жобалар",
+            "#projects"
+          ],
+          [
+            "Болашақ жоспарлар",
+            "#future"
+          ],
+          [
+            "Байланыс",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Amirlan Akhmetzhan портреті",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": "screenshots/kk-desktop.png",
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 ru at 1440px",
+      "status": "PASS",
+      "observed": {
+        "lang": "ru",
+        "viewport": 1440,
+        "contentWidth": 1440,
+        "scrollWidth": 1440,
+        "projectCount": 5,
+        "awards": [
+          "Первое место\nХакатон",
+          "Третье место\nКонкурс экологических проектов"
+        ],
+        "headerLinks": [
+          [
+            "Главная",
+            "#home"
+          ],
+          [
+            "Обо мне",
+            "#about"
+          ],
+          [
+            "Образование",
+            "#education"
+          ],
+          [
+            "Проекты",
+            "#projects"
+          ],
+          [
+            "Планы на будущее",
+            "#future"
+          ],
+          [
+            "Контакты",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Портрет Amirlan Akhmetzhan",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": "screenshots/ru-desktop.png",
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/ru/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-09/14 en at 1440px",
+      "status": "PASS",
+      "observed": {
+        "lang": "en",
+        "viewport": 1440,
+        "contentWidth": 1440,
+        "scrollWidth": 1440,
+        "projectCount": 5,
+        "awards": [
+          "First place\nHackathon",
+          "Third place\nEnvironmental project competition"
+        ],
+        "headerLinks": [
+          [
+            "Home",
+            "#home"
+          ],
+          [
+            "About",
+            "#about"
+          ],
+          [
+            "Education",
+            "#education"
+          ],
+          [
+            "Projects",
+            "#projects"
+          ],
+          [
+            "Future Plans",
+            "#future"
+          ],
+          [
+            "Contact",
+            "#contact"
+          ]
+        ],
+        "portrait": {
+          "loaded": true,
+          "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+          "alt": "Portrait of Amirlan Akhmetzhan",
+          "width": 335.625,
+          "height": 447.5
+        },
+        "beyondViewport": [],
+        "screenshot": "screenshots/en-desktop.png",
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/en/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-05 kk to ru",
+      "status": "PASS",
+      "observed": {
+        "from": "http://127.0.0.1:52062/?lang=kk#education",
+        "destination": "http://127.0.0.1:52062/ru/#education",
+        "reloadBackForward": true
+      }
+    },
+    {
+      "name": "TC-05 kk to en",
+      "status": "PASS",
+      "observed": {
+        "from": "http://127.0.0.1:52062/?lang=kk#education",
+        "destination": "http://127.0.0.1:52062/en/#education",
+        "reloadBackForward": true
+      }
+    },
+    {
+      "name": "TC-05 ru to kk",
+      "status": "PASS",
+      "observed": {
+        "from": "http://127.0.0.1:52062/ru/#education",
+        "destination": "http://127.0.0.1:52062/?lang=kk#education",
+        "reloadBackForward": true
+      }
+    },
+    {
+      "name": "TC-05 ru to en",
+      "status": "PASS",
+      "observed": {
+        "from": "http://127.0.0.1:52062/ru/#education",
+        "destination": "http://127.0.0.1:52062/en/#education",
+        "reloadBackForward": true
+      }
+    },
+    {
+      "name": "TC-05 en to kk",
+      "status": "PASS",
+      "observed": {
+        "from": "http://127.0.0.1:52062/en/#education",
+        "destination": "http://127.0.0.1:52062/?lang=kk#education",
+        "reloadBackForward": true
+      }
+    },
+    {
+      "name": "TC-05 en to ru",
+      "status": "PASS",
+      "observed": {
+        "from": "http://127.0.0.1:52062/en/#education",
+        "destination": "http://127.0.0.1:52062/ru/#education",
+        "reloadBackForward": true
+      }
+    },
+    {
+      "name": "TC-08/11 kk section and contact navigation",
+      "status": "PASS",
+      "observed": {
+        "fragments": [
+          "#main-content",
+          "#home",
+          "#about",
+          "#education",
+          "#projects",
+          "#future",
+          "#contact",
+          "#privacy"
+        ],
+        "directRegionCount": 13,
+        "activationsToProjectsAndContact": 1,
+        "links": [
+          {
+            "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+            "label": "LinkedIn профилім",
+            "relation": "noreferrer"
+          },
+          {
+            "url": "https://github.com/damilushka2007-cpu",
+            "label": "GitHub жобаларым",
+            "relation": "noreferrer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TC-10 kk keyboard and text resizing",
+      "status": "PASS",
+      "observed": {
+        "skip": {
+          "href": "#main-content",
+          "outline": "solid"
+        },
+        "focusStops": 17,
+        "invisible": [],
+        "textResizePercent": 200,
+        "zoom": {
+          "lang": "kk",
+          "viewport": 320,
+          "contentWidth": 320,
+          "scrollWidth": 320,
+          "projectCount": 5,
+          "awards": [
+            "Бірінші орын\nХакатон",
+            "Үшінші орын\nЭкологиялық жобалар байқауы"
+          ],
+          "headerLinks": [
+            [
+              "Басты бет",
+              "#home"
+            ],
+            [
+              "Мен туралы",
+              "#about"
+            ],
+            [
+              "Білім",
+              "#education"
+            ],
+            [
+              "Жобалар",
+              "#projects"
+            ],
+            [
+              "Болашақ жоспарлар",
+              "#future"
+            ],
+            [
+              "Байланыс",
+              "#contact"
+            ]
+          ],
+          "portrait": {
+            "loaded": true,
+            "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "alt": "Amirlan Akhmetzhan портреті",
+            "width": 225.21875,
+            "height": 300.28125
+          },
+          "beyondViewport": []
+        }
+      }
+    },
+    {
+      "name": "TC-15 kk reduced motion",
+      "status": "PASS",
+      "observed": {
+        "no-preference": {
+          "scroll": "smooth",
+          "startup": "0.26s",
+          "transitions": "0.18s, 0.18s, 0.18s",
+          "reduce": false,
+          "nextFocus": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452"
+        },
+        "reduce": {
+          "scroll": "auto",
+          "startup": "0s",
+          "transitions": "0s",
+          "reduce": true,
+          "nextFocus": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452"
+        }
+      }
+    },
+    {
+      "name": "TC-20 kk unknown fragment recovery",
+      "status": "PASS",
+      "observed": {
+        "changed": "http://127.0.0.1:52062/en/",
+        "validFragment": "http://127.0.0.1:52062/?lang=kk#projects",
+        "errors": []
+      }
+    },
+    {
+      "name": "TC-08/11 ru section and contact navigation",
+      "status": "PASS",
+      "observed": {
+        "fragments": [
+          "#main-content",
+          "#home",
+          "#about",
+          "#education",
+          "#projects",
+          "#future",
+          "#contact",
+          "#privacy"
+        ],
+        "directRegionCount": 13,
+        "activationsToProjectsAndContact": 1,
+        "links": [
+          {
+            "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+            "label": "Мой профиль в LinkedIn",
+            "relation": "noreferrer"
+          },
+          {
+            "url": "https://github.com/damilushka2007-cpu",
+            "label": "Мои проекты на GitHub",
+            "relation": "noreferrer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TC-10 ru keyboard and text resizing",
+      "status": "PASS",
+      "observed": {
+        "skip": {
+          "href": "#main-content",
+          "outline": "solid"
+        },
+        "focusStops": 17,
+        "invisible": [],
+        "textResizePercent": 200,
+        "zoom": {
+          "lang": "ru",
+          "viewport": 320,
+          "contentWidth": 320,
+          "scrollWidth": 320,
+          "projectCount": 5,
+          "awards": [
+            "Первое место\nХакатон",
+            "Третье место\nКонкурс экологических проектов"
+          ],
+          "headerLinks": [
+            [
+              "Главная",
+              "#home"
+            ],
+            [
+              "Обо мне",
+              "#about"
+            ],
+            [
+              "Образование",
+              "#education"
+            ],
+            [
+              "Проекты",
+              "#projects"
+            ],
+            [
+              "Планы на будущее",
+              "#future"
+            ],
+            [
+              "Контакты",
+              "#contact"
+            ]
+          ],
+          "portrait": {
+            "loaded": true,
+            "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "alt": "Портрет Amirlan Akhmetzhan",
+            "width": 225.21875,
+            "height": 300.28125
+          },
+          "beyondViewport": []
+        }
+      }
+    },
+    {
+      "name": "TC-15 ru reduced motion",
+      "status": "PASS",
+      "observed": {
+        "no-preference": {
+          "scroll": "smooth",
+          "startup": "0.26s",
+          "transitions": "0.18s, 0.18s, 0.18s",
+          "reduce": false,
+          "nextFocus": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452"
+        },
+        "reduce": {
+          "scroll": "auto",
+          "startup": "0s",
+          "transitions": "0s",
+          "reduce": true,
+          "nextFocus": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452"
+        }
+      }
+    },
+    {
+      "name": "TC-20 ru unknown fragment recovery",
+      "status": "PASS",
+      "observed": {
+        "changed": "http://127.0.0.1:52062/en/",
+        "validFragment": "http://127.0.0.1:52062/ru/#projects",
+        "errors": []
+      }
+    },
+    {
+      "name": "TC-08/11 en section and contact navigation",
+      "status": "PASS",
+      "observed": {
+        "fragments": [
+          "#main-content",
+          "#home",
+          "#about",
+          "#education",
+          "#projects",
+          "#future",
+          "#contact",
+          "#privacy"
+        ],
+        "directRegionCount": 13,
+        "activationsToProjectsAndContact": 1,
+        "links": [
+          {
+            "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+            "label": "My LinkedIn profile",
+            "relation": "noreferrer"
+          },
+          {
+            "url": "https://github.com/damilushka2007-cpu",
+            "label": "My GitHub projects",
+            "relation": "noreferrer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TC-10 en keyboard and text resizing",
+      "status": "PASS",
+      "observed": {
+        "skip": {
+          "href": "#main-content",
+          "outline": "solid"
+        },
+        "focusStops": 17,
+        "invisible": [],
+        "textResizePercent": 200,
+        "zoom": {
+          "lang": "en",
+          "viewport": 320,
+          "contentWidth": 320,
+          "scrollWidth": 320,
+          "projectCount": 5,
+          "awards": [
+            "First place\nHackathon",
+            "Third place\nEnvironmental project competition"
+          ],
+          "headerLinks": [
+            [
+              "Home",
+              "#home"
+            ],
+            [
+              "About",
+              "#about"
+            ],
+            [
+              "Education",
+              "#education"
+            ],
+            [
+              "Projects",
+              "#projects"
+            ],
+            [
+              "Future Plans",
+              "#future"
+            ],
+            [
+              "Contact",
+              "#contact"
+            ]
+          ],
+          "portrait": {
+            "loaded": true,
+            "src": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "alt": "Portrait of Amirlan Akhmetzhan",
+            "width": 225.21875,
+            "height": 300.28125
+          },
+          "beyondViewport": []
+        }
+      }
+    },
+    {
+      "name": "TC-15 en reduced motion",
+      "status": "PASS",
+      "observed": {
+        "no-preference": {
+          "scroll": "smooth",
+          "startup": "0.26s",
+          "transitions": "0.18s, 0.18s, 0.18s",
+          "reduce": false,
+          "nextFocus": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452"
+        },
+        "reduce": {
+          "scroll": "auto",
+          "startup": "0s",
+          "transitions": "0s",
+          "reduce": true,
+          "nextFocus": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452"
+        }
+      }
+    },
+    {
+      "name": "TC-20 en unknown fragment recovery",
+      "status": "PASS",
+      "observed": {
+        "changed": "http://127.0.0.1:52062/ru/",
+        "validFragment": "http://127.0.0.1:52062/en/#projects",
+        "errors": []
+      }
+    },
+    {
+      "name": "TC-12/21 save and restore ru",
+      "status": "PASS",
+      "observed": {
+        "stored": {
+          "amirlan-portfolio.locale": "ru"
+        },
+        "restored": "http://127.0.0.1:52062/ru/",
+        "explicit": "en",
+        "finalLocale": "kk",
+        "cookies": [],
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/ru/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/ru/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/en/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-12/21 save and restore en",
+      "status": "PASS",
+      "observed": {
+        "stored": {
+          "amirlan-portfolio.locale": "en"
+        },
+        "restored": "http://127.0.0.1:52062/en/",
+        "explicit": "ru",
+        "finalLocale": "kk",
+        "cookies": [],
+        "requests": [
+          {
+            "url": "http://127.0.0.1:52062/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/en/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/en/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/ru/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/?lang=kk",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/css/site.css",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/js/locale.js",
+            "method": "GET"
+          },
+          {
+            "url": "http://127.0.0.1:52062/assets/img/portrait-360.webp",
+            "method": "GET"
+          }
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-21 invalid, cleared and denied storage",
+      "status": "PASS",
+      "observed": {
+        "invalidAndClearedFallBackTo": "kk",
+        "deniedStillNavigates": true,
+        "deniedFallsBackTo": "kk",
+        "displayedPrivacy": "Таңдаған тіліңіз осы браузерде сақталады. Сайт аналитика жүргізбейді, cookie файлдарын өзі орнатпайды және байланыс нысанын пайдаланбайды. Хостинг провайдері мен сілтемелер арқылы ашылатын сервистер техникалық деректерді өз ережелеріне сай өңдеуі мүмкін."
+      }
+    },
+    {
+      "name": "TC-10 kk axe WCAG A/AA screen",
+      "status": "PASS",
+      "observed": {
+        "version": "4.14.0",
+        "passes": 21,
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "name": "TC-10 ru axe WCAG A/AA screen",
+      "status": "PASS",
+      "observed": {
+        "version": "4.14.0",
+        "passes": 21,
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "name": "TC-10 en axe WCAG A/AA screen",
+      "status": "PASS",
+      "observed": {
+        "version": "4.14.0",
+        "passes": 21,
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "name": "TC-16 kk local throttled performance sample",
+      "status": "PASS",
+      "observed": {
+        "samples": [
+          {
+            "lcpMs": 1068,
+            "transferBytes": 94459
+          },
+          {
+            "lcpMs": 1024,
+            "transferBytes": 94459
+          },
+          {
+            "lcpMs": 1028,
+            "transferBytes": 94459
+          }
+        ],
+        "medianLcpMs": 1028,
+        "meetsLocalThreshold": true
+      }
+    },
+    {
+      "name": "TC-16 ru local throttled performance sample",
+      "status": "PASS",
+      "observed": {
+        "samples": [
+          {
+            "lcpMs": 976,
+            "transferBytes": 94590
+          },
+          {
+            "lcpMs": 1028,
+            "transferBytes": 94590
+          },
+          {
+            "lcpMs": 976,
+            "transferBytes": 94590
+          }
+        ],
+        "medianLcpMs": 976,
+        "meetsLocalThreshold": true
+      }
+    },
+    {
+      "name": "TC-16 en local throttled performance sample",
+      "status": "PASS",
+      "observed": {
+        "samples": [
+          {
+            "lcpMs": 956,
+            "transferBytes": 92658
+          },
+          {
+            "lcpMs": 964,
+            "transferBytes": 92658
+          },
+          {
+            "lcpMs": 960,
+            "transferBytes": 92658
+          }
+        ],
+        "medianLcpMs": 960,
+        "meetsLocalThreshold": true
+      }
+    },
+    {
+      "name": "TC-17 Chrome, JavaScript on",
+      "status": "PASS",
+      "observed": {
+        "observed": [
+          "http://127.0.0.1:52062/en/#projects",
+          "http://127.0.0.1:52062/en/#projects",
+          "http://127.0.0.1:52062/?lang=kk#projects"
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-17 Chrome, JavaScript off",
+      "status": "PASS",
+      "observed": {
+        "observed": [
+          "http://127.0.0.1:52062/en/",
+          "http://127.0.0.1:52062/en/",
+          "http://127.0.0.1:52062/?lang=kk"
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-17 Edge, JavaScript on",
+      "status": "PASS",
+      "observed": {
+        "observed": [
+          "http://127.0.0.1:52062/en/#projects",
+          "http://127.0.0.1:52062/en/#projects",
+          "http://127.0.0.1:52062/?lang=kk#projects"
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "TC-17 Edge, JavaScript off",
+      "status": "PASS",
+      "observed": {
+        "observed": [
+          "http://127.0.0.1:52062/en/",
+          "http://127.0.0.1:52062/en/",
+          "http://127.0.0.1:52062/?lang=kk"
+        ],
+        "errors": [],
+        "badResponses": []
+      }
+    }
+  ],
+  "origin": "http://127.0.0.1:52062",
+  "finished": "2026-12-04T20:37:24.266Z",
+  "counts": {
+    "PASS": 43,
+    "FAIL": 0
+  }
+}

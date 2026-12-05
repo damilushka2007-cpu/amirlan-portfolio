@@ -1,0 +1,256 @@
+{
+  "testedAt": "2026-12-05T09:07:25.400Z",
+  "cases": [
+    {
+      "caseId": "TC-12 disclosure",
+      "locale": "kk",
+      "result": "FAIL",
+      "privacy": "Таңдаған тіліңіз осы браузерде сақталады. Сайт аналитика жүргізбейді, cookie файлдарын өзі орнатпайды және байланыс нысанын пайдаланбайды. Хостинг провайдері мен сілтемелер арқылы ашылатын сервистер техникалық деректерді өз ережелеріне сай өңдеуі мүмкін."
+    },
+    {
+      "caseId": "TC-12/21 storage and fallback",
+      "locale": "kk",
+      "result": "PASS",
+      "modes": [
+        {
+          "mode": "allowed",
+          "selectionLocale": "en",
+          "freshRootLocale": "en",
+          "storage": {
+            "amirlan-portfolio.locale": "en"
+          },
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        },
+        {
+          "mode": "denied",
+          "selectionLocale": "en",
+          "freshRootLocale": "kk",
+          "storage": null,
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        },
+        {
+          "mode": "js-off",
+          "selectionLocale": "en",
+          "freshRootLocale": "kk",
+          "storage": null,
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        }
+      ]
+    },
+    {
+      "caseId": "TC-11 local routing and phone omission",
+      "locale": "kk",
+      "result": "FAIL",
+      "contacts": [
+        {
+          "href": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+          "rel": "noreferrer",
+          "label": "LinkedIn профилім",
+          "withinViewport": true
+        },
+        {
+          "href": "https://github.com/damilushka2007-cpu",
+          "rel": "noreferrer",
+          "label": "GitHub жобаларым",
+          "withinViewport": true
+        },
+        {
+          "href": "https://t.me/Damilushka2007",
+          "rel": "noreferrer",
+          "label": "Telegram арқылы жазу",
+          "withinViewport": true
+        }
+      ],
+      "phoneLinkCount": 1,
+      "outboundCount": 4,
+      "activations": [
+        {
+          "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+          "method": "GET"
+        },
+        {
+          "url": "https://github.com/damilushka2007-cpu",
+          "method": "GET"
+        },
+        {
+          "url": "https://t.me/Damilushka2007",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "caseId": "TC-12 disclosure",
+      "locale": "ru",
+      "result": "FAIL",
+      "privacy": "Выбранный язык сохраняется в этом браузере. Сайт не использует собственную аналитику, не устанавливает свои файлы cookie, и на нём нет формы обратной связи. Хостинг-провайдер и сервисы по ссылкам могут обрабатывать технические данные по своим правилам."
+    },
+    {
+      "caseId": "TC-12/21 storage and fallback",
+      "locale": "ru",
+      "result": "PASS",
+      "modes": [
+        {
+          "mode": "allowed",
+          "selectionLocale": "en",
+          "freshRootLocale": "en",
+          "storage": {
+            "amirlan-portfolio.locale": "en"
+          },
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        },
+        {
+          "mode": "denied",
+          "selectionLocale": "en",
+          "freshRootLocale": "kk",
+          "storage": null,
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        },
+        {
+          "mode": "js-off",
+          "selectionLocale": "en",
+          "freshRootLocale": "kk",
+          "storage": null,
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        }
+      ]
+    },
+    {
+      "caseId": "TC-11 local routing and phone omission",
+      "locale": "ru",
+      "result": "FAIL",
+      "contacts": [
+        {
+          "href": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+          "rel": "noreferrer",
+          "label": "Мой профиль в LinkedIn",
+          "withinViewport": true
+        },
+        {
+          "href": "https://github.com/damilushka2007-cpu",
+          "rel": "noreferrer",
+          "label": "Мои проекты на GitHub",
+          "withinViewport": true
+        },
+        {
+          "href": "https://t.me/Damilushka2007",
+          "rel": "noreferrer",
+          "label": "Написать в Telegram",
+          "withinViewport": true
+        }
+      ],
+      "phoneLinkCount": 1,
+      "outboundCount": 4,
+      "activations": [
+        {
+          "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+          "method": "GET"
+        },
+        {
+          "url": "https://github.com/damilushka2007-cpu",
+          "method": "GET"
+        },
+        {
+          "url": "https://t.me/Damilushka2007",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "caseId": "TC-12 disclosure",
+      "locale": "en",
+      "result": "FAIL",
+      "privacy": "Your language choice is saved in this browser. This portfolio uses no site-managed analytics, cookies, or contact forms. The hosting provider and linked services may process technical data under their own policies."
+    },
+    {
+      "caseId": "TC-12/21 storage and fallback",
+      "locale": "en",
+      "result": "PASS",
+      "modes": [
+        {
+          "mode": "allowed",
+          "selectionLocale": "ru",
+          "freshRootLocale": "ru",
+          "storage": {
+            "amirlan-portfolio.locale": "ru"
+          },
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        },
+        {
+          "mode": "denied",
+          "selectionLocale": "ru",
+          "freshRootLocale": "kk",
+          "storage": null,
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        },
+        {
+          "mode": "js-off",
+          "selectionLocale": "ru",
+          "freshRootLocale": "kk",
+          "storage": null,
+          "behaviorMatches": true,
+          "disclosureMatches": false
+        }
+      ]
+    },
+    {
+      "caseId": "TC-11 local routing and phone omission",
+      "locale": "en",
+      "result": "FAIL",
+      "contacts": [
+        {
+          "href": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+          "rel": "noreferrer",
+          "label": "My LinkedIn profile",
+          "withinViewport": true
+        },
+        {
+          "href": "https://github.com/damilushka2007-cpu",
+          "rel": "noreferrer",
+          "label": "My GitHub projects",
+          "withinViewport": true
+        },
+        {
+          "href": "https://t.me/Damilushka2007",
+          "rel": "noreferrer",
+          "label": "Message on Telegram",
+          "withinViewport": true
+        }
+      ],
+      "phoneLinkCount": 1,
+      "outboundCount": 4,
+      "activations": [
+        {
+          "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+          "method": "GET"
+        },
+        {
+          "url": "https://github.com/damilushka2007-cpu",
+          "method": "GET"
+        },
+        {
+          "url": "https://t.me/Damilushka2007",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "caseId": "TC-18 repository history",
+      "locale": null,
+      "result": "FAIL",
+      "reachableCommits": 0
+    }
+  ],
+  "browser": "158.0.8127.108",
+  "counts": {
+    "PASS": 3,
+    "FAIL": 7
+  }
+}

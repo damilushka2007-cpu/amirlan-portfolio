@@ -1,0 +1,44 @@
+classDiagram
+    direction LR
+
+    class StaticHost["InfinityFree static hosting"] {
+        <<component>>
+        Serve static files over HTTPS
+    }
+    class LocalizedPages["Localized HTML documents"] {
+        <<component>>
+        Kazakh, Russian and English
+        Sections, native links and metadata
+    }
+    class SharedStyles["Shared CSS stylesheet"] {
+        <<component>>
+        Layout, focus and reduced motion
+    }
+    class LocaleEnhancement["Vanilla JS locale enhancement"] {
+        <<component>>
+        Recognized fragment transfer
+        Bare-root preference restoration
+    }
+    class ApprovedPortrait["Approved portrait derivative"] {
+        <<component>>
+        Optional local image
+    }
+    class Browser["Web browser"] {
+        <<executionEnvironment>>
+    }
+    class PreferenceStore["Browser localStorage"] {
+        <<component>>
+        Single locale code
+    }
+    class ProfessionalProfiles["GitHub and LinkedIn"] {
+        <<external>>
+    }
+
+    Browser ..> StaticHost : requests public files over HTTPS
+    StaticHost ..> LocalizedPages : serves
+    LocalizedPages ..> SharedStyles : loads same-origin styles
+    LocalizedPages ..> LocaleEnhancement : loads optional same-origin script
+    LocalizedPages ..> ApprovedPortrait : loads only if cleared
+    LocalizedPages ..> ProfessionalProfiles : user-activated HTTPS links
+    LocaleEnhancement ..> Browser : resolves fixed URLs and known fragments
+    LocaleEnhancement ..> PreferenceStore : optional read and explicit write

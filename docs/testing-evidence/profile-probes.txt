@@ -1,0 +1,6 @@
+Target https://github.com/damilushka2007-cpu
+HTTP 200 effective https://github.com/damilushka2007-cpu redirect-count 0
+curl exit 0
+Target https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452
+HTTP 999 effective https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452 redirect-count 0
+curl exit 0

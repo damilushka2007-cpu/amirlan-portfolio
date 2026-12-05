@@ -1,0 +1,46 @@
+Chrome 158.0.8127.38
+PASS TC-09/14 kk at 320px
+PASS TC-09/14 ru at 320px
+PASS TC-09/14 en at 320px
+PASS TC-09/14 kk at 390px
+PASS TC-09/14 ru at 390px
+PASS TC-09/14 en at 390px
+PASS TC-09/14 kk at 768px
+PASS TC-09/14 ru at 768px
+PASS TC-09/14 en at 768px
+PASS TC-09/14 kk at 1440px
+PASS TC-09/14 ru at 1440px
+PASS TC-09/14 en at 1440px
+PASS TC-05 kk to ru
+PASS TC-05 kk to en
+PASS TC-05 ru to kk
+PASS TC-05 ru to en
+PASS TC-05 en to kk
+PASS TC-05 en to ru
+PASS TC-08/11 kk section and contact navigation
+PASS TC-10 kk keyboard and text resizing
+PASS TC-15 kk reduced motion
+PASS TC-20 kk unknown fragment recovery
+PASS TC-08/11 ru section and contact navigation
+PASS TC-10 ru keyboard and text resizing
+PASS TC-15 ru reduced motion
+PASS TC-20 ru unknown fragment recovery
+PASS TC-08/11 en section and contact navigation
+PASS TC-10 en keyboard and text resizing
+PASS TC-15 en reduced motion
+PASS TC-20 en unknown fragment recovery
+PASS TC-12/21 save and restore ru
+PASS TC-12/21 save and restore en
+PASS TC-21 invalid, cleared and denied storage
+PASS TC-10 kk axe WCAG A/AA screen
+PASS TC-10 ru axe WCAG A/AA screen
+PASS TC-10 en axe WCAG A/AA screen
+PASS TC-16 kk local throttled performance sample
+PASS TC-16 ru local throttled performance sample
+PASS TC-16 en local throttled performance sample
+PASS TC-17 Chrome, JavaScript on
+PASS TC-17 Chrome, JavaScript off
+Edge 158.0.4370.45
+PASS TC-17 Edge, JavaScript on
+PASS TC-17 Edge, JavaScript off
+{"PASS":43,"FAIL":0}
