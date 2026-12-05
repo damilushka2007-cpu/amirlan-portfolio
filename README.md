@@ -2,7 +2,7 @@
 
 Amirlan Akhmetzhan’s **TSIS #01 — Vibe-Coded Personal Website** presents his Information Systems studies at Kazakh-British Technical University, interests, achievements, five academic projects, and AI Developer career goal in Kazakh, Russian, and English.
 
-**Current status** The current local build includes Amirlan’s approved portrait. All five teacher checkpoints and deployment remain pending.
+**Current status** The current local build includes Amirlan’s approved website portrait. GitHub publication, all five teacher checkpoints, and hosting deployment remain pending. [Publication audit](docs/publication-audit.md)
 
 ## Local preview
 
@@ -29,10 +29,13 @@ The three pages are [Kazakh](site/index.html), [Russian](site/ru/index.html), an
 | [docs/debugging.md](docs/debugging.md) | Defect fixes, before-and-after regression evidence, and verified source history. |
 | [docs/refactoring.md](docs/refactoring.md) | Refactoring decisions and measured browser and visual comparisons. |
 | [docs/implementation.md](docs/implementation.md) | Implementation, local verification, initial coding prompt, and snapshot details. |
+| [docs/ai-code-review.md](docs/ai-code-review.md) | T7 recommendations and confirmed student decisions. |
+| [docs/testing.md](docs/testing.md) | Test cases, browser evidence, and saved screenshots. |
+| [LICENSE.md](LICENSE.md) | Rights notice and asset attribution. |
 | [AGENTS.md](AGENTS.md) | Repository scope, conventions, commands, and acceptance rules for later work. |
 
 ## Release scope
 
-The first usable repository snapshot is `snapshots/first-usable-implementation.zip`. The deployable root is `site/`. The future InfinityFree release requires the actual HTTPS origin for final canonical and alternate metadata. [Free-subdomain HTTPS guidance](https://forum.infinityfree.com/t/changes-to-ssl-for-free-subdomains/110169)
+The first usable repository snapshot is `snapshots/first-usable-implementation.zip`. The deployable root is `site/`. Upload only its contents after approval and use the actual InfinityFree HTTPS origin for final canonical and alternate metadata. [InfinityFree release procedure](docs/infinityfree-release.md)
 
 Assignment source is *Lesson 14[YV] - AI-driven Software Engineering - TSIS 01.pdf*. The final submission and deadline are documented in the [backlog](docs/backlog.md#evidence-and-submission).
