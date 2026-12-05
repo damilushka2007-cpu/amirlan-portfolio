@@ -51,7 +51,7 @@
 | FR-09 | All essential content, navigation, control labels, accessibility text, and any site-authored status or error messages shall be complete and equivalent across the three locales. Amirlan shall review the final translations. |
 | FR-10 | Each locale page shall declare its correct `lang` value and include its own title and description in the source HTML. The hosted versions shall have self-canonical HTTPS URLs, reciprocal `hreflang` links for `kk`, `ru`, and `en`, and an `x-default` link to the Kazakh home page. |
 | FR-11 | The Contact section shall link to the supplied GitHub, LinkedIn, and username-only Telegram destinations using descriptive labels, with LinkedIn identified as the professional contact route. Public pages and links shall omit personal phone numbers. Project-specific external links shall appear only when verified and cleared for publication. |
-| FR-12 | The site shall show a short localized privacy statement that matches the site’s actual data handling and distinguishes the site’s practices from those of the host and linked services. |
+| FR-12 | The site shall show a short localized privacy statement that matches its data handling. Explain that saving the language choice requires JavaScript and browser storage, and that switching still works without saving it when either is unavailable. Distinguish site practices from the host and linked services. |
 
 ## Non-functional requirements
 
