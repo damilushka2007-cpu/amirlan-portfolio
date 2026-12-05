@@ -116,7 +116,7 @@ Each locale will publish reciprocal HTTPS alternatives for all three languages a
 
 | ID | Item | Source and owner or rights holder | Publication decision |
 | --- | --- | --- | --- |
-| AS-01 | Portrait | Amirlan supplied his portrait and explicitly approved public use on this portfolio. | The local build uses metadata-free 360 and 720 pixel WebP derivatives. The original remains private. |
+| AS-01 | Portrait | Amirlan supplied his portrait, confirmed the necessary image rights or permission, and approved its use on the portfolio website and public GitHub distribution of the derivatives and portfolio screenshots. | The metadata-checked 360 and 720 pixel WebP derivatives and portfolio screenshots may be published in the project repository. The original remains private. |
 | AS-02 | GitHub profile (CI-36) | Amirlan supplied his profile on GitHub. | Public candidate. Verify the exact destination and public visibility. [GitHub profile](https://github.com/damilushka2007-cpu) |
 | AS-03 | LinkedIn profile (CI-37) | Amirlan supplied his profile on LinkedIn. | Public candidate and intended contact route. Verify the exact destination and public visibility. [LinkedIn profile](https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452) |
 | AS-04 | Project screenshots, media, repository links, or demo URLs | No project-specific media or URLs supplied for this portfolio. Sources, rights holders, and any collaborators are to be documented per item if proposed. | The baseline uses text entries. Add only cleared items with a working public destination if applicable. |
