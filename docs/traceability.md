@@ -20,7 +20,7 @@ The [requirements baseline](requirements.md) defines FR, NFR, US, and AC IDs. Th
 | FR-08 | US-03, US-07 | AC-05, AC-17, AC-21 | BL-03, BL-04, BL-05 | [Switching and preference behavior](design.md#language-preference-and-switching) and [sequence](design/sequence.mmd) |
 | FR-09 | US-03 | AC-06 | BL-02, BL-03, BL-04, BL-05 | [Localization](design.md#localization-and-metadata) backed by the [content inventory](content-inventory.md) |
 | FR-10 | US-03 | AC-07 | BL-03, BL-05, BL-10 | [Static locale sources and metadata](design.md#localization-and-metadata) |
-| FR-11 | US-02, US-05 | AC-04, AC-11 | BL-02, BL-03, BL-04, BL-05, BL-07 | Contact and project link scope in the [information architecture](design.md#information-architecture) |
+| FR-11 | US-02, US-05 | AC-04, AC-11 | BL-02, BL-03, BL-04, BL-05, BL-07 | Contact and project links in the [information architecture](design.md#information-architecture). The [sitemap](design/sitemap.mmd) and [component diagram](design/component.mmd) show username-only Telegram alongside GitHub and LinkedIn. |
 | FR-12 | US-05 | AC-12 | BL-02, BL-03, BL-04, BL-08 | Footer `#privacy` in the [information architecture](design.md#information-architecture) and CI-38 in the [inventory](content-inventory.md#career-contact-and-privacy) |
 | NFR-01 | US-04 | AC-09 | BL-03, BL-04, BL-05 | [Viewport layout rules](design.md#layout-and-accessibility) and [mobile wireframe](design/mobile-wireframe.svg) |
 | NFR-02 | US-04 | AC-08 | BL-03, BL-04, BL-05, BL-08 | Visible header navigation in [layout](design.md#layout-and-accessibility) |
@@ -58,6 +58,10 @@ The [requirements baseline](requirements.md) defines FR, NFR, US, and AC IDs. Th
 | AC-21 | TC-21 | Select Russian and English and revisit the bare root on the same origin. Confirm restoration, explicit Kazakh and other deep-link precedence, switching back to Kazakh, reload, and Back/Forward. Try cleared, invalid, and unavailable storage and verify safe fallback. Capture URLs and the single storage key. | **PASS** | [Original result](testing.md#case-results) · [Storage regression](debugging.md#regression-results) · [Refactor check](refactoring.md#regression-results) |
 
 ## Execution and evidence
+
+- **T7-R01 and T7-R03** The [local regression evidence](testing-evidence/t7/regression.txt) confirms the overwrite guard (NFR-07, supporting TC-18), unchanged hashes for 49 historical files, and the corrected design-to-source contact mapping (FR-11, supporting TC-11). Both Mermaid diagrams rendered, and the protected [Chrome and Edge rerun](testing-evidence/t7/browser-results.json) passed all 43 local browser subchecks. TC-11 still needs external profile verification.
+- **T7-R02 and T7-R06** The [InfinityFree procedure](infinityfree-release.md) maps hosted metadata, performance, and security to TC-07, TC-16, and TC-19. Those cases and the hosted redirect follow-up are blocked on deployment. TC-21 retains its local PASS.
+- **T7-R04 and T7-R05** The [owner and participant checklist](ai-code-review.md#owner-and-participant-checklist) covers TC-03, TC-06, TC-08, TC-11, and TC-17. These cases remain blocked pending the listed people, profile access, and browsers.
 
 - Plan to execute at least 12 tests, as required by T6. Execute all applicable planned cases before release. Record TC-14 as **Not applicable** with a reason if the portrait is withheld. TC-13 covers the withholding behavior regardless of the final portrait decision.
 - Form submission and validation are **Not applicable to the current build, pending CP-01 teacher confirmation**. TC-12 found zero forms or visitor input controls, and TC-11 exercised the links-only contact route. This is an applicability note outside the 21 test statuses.

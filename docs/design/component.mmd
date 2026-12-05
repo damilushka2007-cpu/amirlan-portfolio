@@ -33,6 +33,9 @@ classDiagram
     class ProfessionalProfiles["GitHub and LinkedIn"] {
         <<external>>
     }
+    class TelegramMessaging["Telegram username messaging"] {
+        <<external>>
+    }
 
     Browser ..> StaticHost : requests public files over HTTPS
     StaticHost ..> LocalizedPages : serves
@@ -40,5 +43,6 @@ classDiagram
     LocalizedPages ..> LocaleEnhancement : loads optional same-origin script
     LocalizedPages ..> ApprovedPortrait : loads only if cleared
     LocalizedPages ..> ProfessionalProfiles : user-activated HTTPS links
+    LocalizedPages ..> TelegramMessaging : user-activated username-only HTTPS link
     LocaleEnhancement ..> Browser : resolves fixed URLs and known fragments
     LocaleEnhancement ..> PreferenceStore : optional read and explicit write

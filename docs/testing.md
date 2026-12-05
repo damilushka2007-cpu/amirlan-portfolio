@@ -74,6 +74,13 @@ The six PNGs are full-page Chrome captures. The [portrait-withheld capture](test
 - [Playwright console output](testing-evidence/browser-run.txt) and [structured observations](testing-evidence/browser-results.json), including CSS sizes, focus, requests, measured performance, and storage.
 - [Static run](testing-evidence/static-run.txt), [HTML5 parser output](testing-evidence/html5-parse.txt), [snapshot and link activation output](testing-evidence/supplemental-run.txt), and [public profile HTTP probes](testing-evidence/profile-probes.txt).
 - Axe JSON for [Kazakh](testing-evidence/axe-kk.json), [Russian](testing-evidence/axe-ru.json), and [English](testing-evidence/axe-en.json).
-- Reproducible automation is in [run-browser.cjs](testing-evidence/run-browser.cjs) and [run-static.py](testing-evidence/run-static.py). Set `T6_PLAYWRIGHT` to a local Playwright package and `T6_AXE_JS` to a local axe bundle before running `node docs/testing-evidence/run-browser.cjs`. Run `python docs/testing-evidence/run-static.py` with lxml available. Both operate on loopback and keep dependencies outside the website.
+- Reproducible automation is in [run-browser.cjs](testing-evidence/run-browser.cjs) and [run-static.py](testing-evidence/run-static.py). Set `T6_PLAYWRIGHT` to a local Playwright package and `T6_AXE_JS` to a local axe bundle. The browser runner requires a new output directory under an existing parent and refuses to reuse any existing path. In PowerShell, run:
+
+  ```powershell
+  $env:T6_EVIDENCE_DIR = Join-Path $env:TEMP ('portfolio-browser-' + [guid]::NewGuid())
+  node docs/testing-evidence/run-browser.cjs
+  ```
+
+  Run `python docs/testing-evidence/run-static.py` with lxml available. Both runners operate on loopback and keep dependencies outside the website.
 
 The [security review](security-review.md) and [defect log](defect-log.md) retain the findings for debugging and CP-04. The [traceability matrix](traceability.md) records the status of every test.

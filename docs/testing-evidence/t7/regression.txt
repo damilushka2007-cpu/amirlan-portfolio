@@ -1,0 +1,13 @@
+Historical evidence before: 49 files, manifest SHA-256 0f7097843584c5bd0b58a5f75e7a441d8341cc19db3951e58b95c1d741021bff
+BEFORE: missing output setting reached browser launch and overwrote the seeded report beside the runner.
+AFTER PASS: missing output setting refused before loading Playwright.
+AFTER PASS: an existing empty directory was refused without writes.
+AFTER PASS: a new directory received its own report for the controlled launch failure.
+AFTER PASS: rerun to the same directory was refused and its report was byte-identical.
+BEFORE: the design, sitemap, and component diagram did not mention Telegram.
+AFTER PASS: design and both diagram sources include Telegram. All three locale Contact sections match the approved HTTPS destinations and exclude phone-bearing contact URLs.
+Historical evidence after:  49 files, manifest SHA-256 0f7097843584c5bd0b58a5f75e7a441d8341cc19db3951e58b95c1d741021bff
+AFTER PASS: historical evidence hashes, public source, and snapshots stayed unchanged.
+PASS Mermaid 12.4.1: sitemap rendered as SVG with GitHub, LinkedIn and username-only Telegram labels.
+PASS Mermaid 12.4.1: component rendered as SVG with GitHub, LinkedIn and username-only Telegram labels.
+PASS Full protected browser run: 43 passed, 0 failed. Chrome 158.0.8127.108 and Edge 158.0.4370.45. See browser-results.json.

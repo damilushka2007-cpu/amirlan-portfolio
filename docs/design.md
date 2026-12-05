@@ -28,7 +28,7 @@ The six primary sections appear in the same order in the navigation and the docu
 | `#education` | KBTU and School-Lyceum No. 92 in a current-to-previous timeline. Selected academic subjects at `#subjects` and skills at `#skills` are grouped alongside it. | Primary Education link. All subsections support direct links. |
 | `#projects` | Five text-first cards for Smart Campus Room Availability Checker, Gym Booking System, Expense Tracker, Botai 3D Virtual Tour, and ALEM Smartphone Concept. | Primary Projects link. A card has a direct HTTPS project link only when cleared. |
 | `#future` | The goal of becoming an AI Developer. | Primary Future Plans link. |
-| `#contact` | The supplied LinkedIn profile for professional enquiries and GitHub profile for project work. | Primary Contact link. Use descriptive text links in the current tab. |
+| `#contact` | The supplied LinkedIn profile for professional enquiries, GitHub profile for project work, and approved username-only Telegram link for optional messaging. | Primary Contact link. Use descriptive HTTPS text links in the current tab. Telegram is a user-activated external destination. |
 | Footer at `#privacy` | Localized privacy statement covering browser-local preference, the host, and external services. | A Privacy link in the Contact section targets the footer. |
 
 The subject areas and skills are tied to the selected academic projects. The [content inventory](content-inventory.md#selected-academic-subjects-and-skills) contains draft copy and its project basis. Amirlan reviews the wording before release. Formal course titles, completion claims, grades, and skill ratings require evidence and are outside the current content.

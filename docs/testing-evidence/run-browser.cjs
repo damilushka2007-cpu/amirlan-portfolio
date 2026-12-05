@@ -4,9 +4,20 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const http = require("node:http");
 const path = require("node:path");
-const { chromium } = require(process.env.T6_PLAYWRIGHT || "playwright");
 
-const evidence = path.resolve(process.env.T6_EVIDENCE_DIR || __dirname);
+const outputDirectory = process.env.T6_EVIDENCE_DIR;
+if (!outputDirectory?.trim()) {
+  throw new Error("Set T6_EVIDENCE_DIR to a new directory under an existing parent.");
+}
+const evidence = path.resolve(outputDirectory);
+try {
+  fs.mkdirSync(evidence);
+} catch (error) {
+  if (error.code !== "EEXIST") throw error;
+  throw new Error(`Evidence output already exists: ${evidence}. Choose a new directory.`);
+}
+
+const { chromium } = require(process.env.T6_PLAYWRIGHT || "playwright");
 const site = path.resolve(process.env.T6_SITE_DIR || path.join(__dirname, "../../site"));
 const screenshotDir = path.join(evidence, "screenshots");
 const languages = { kk: "/?lang=kk", ru: "/ru/", en: "/en/" };
@@ -393,7 +404,7 @@ async function compatibility(browser, name) {
 }
 
 async function main() {
-  fs.mkdirSync(screenshotDir, { recursive: true });
+  fs.mkdirSync(screenshotDir);
   await new Promise((resolve, reject) => {
     server.once("error", reject);
     server.listen(0, "127.0.0.1", resolve);
