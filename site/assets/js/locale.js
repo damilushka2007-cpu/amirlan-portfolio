@@ -36,10 +36,12 @@
     location.assign(destination.href);
   });
 
-  // Keep explicit URLs, reloads, and history traversal authoritative.
-  const isBareRoot = location.pathname === siteRoot.pathname &&
-    !location.search && !location.hash;
-  if (!isBareRoot || performance.getEntriesByType?.("navigation")[0]?.type !== "navigate") return;
+  // InfinityFree adds this query when validating a fresh bare-root visit.
+  const isHostingReturn = siteRoot.origin === "https://amirlan-portfolio.free.nf" &&
+    location.search === "?i=1" && document.referrer === siteRoot.href;
+  const canRestorePreference = location.pathname === siteRoot.pathname &&
+    !location.hash && (!location.search || isHostingReturn);
+  if (!canRestorePreference || performance.getEntriesByType?.("navigation")[0]?.type !== "navigate") return;
 
   let savedLocale;
   try {
