@@ -146,6 +146,16 @@ def audit_locale(code, location, content):
 
     test_origin = "https://example.invalid"
     base = test_origin + LOCALES[code]
+    for prefix in ("", "/preview"):
+        page_url = test_origin + prefix + LOCALES[code]
+        links = document.xpath(locale_nav + "//a[@data-locale]")
+        routes = {link.get("data-locale"): urljoin(page_url, link.get("href")) for link in links}
+        expected = {locale: test_origin + prefix + route for locale, route in LOCALES.items()}
+        expected["kk"] += "?lang=kk"
+        require(len(links) == 3 and routes == expected, code + " locale switch destinations")
+    for name in ("award-list", "timeline", "skill-list"):
+        require(len(document.xpath(f"//*[self::ul or self::ol][{by_class(name)}][@role='list']")) == 1,
+                code + " list semantics for " + name)
     canonical = document.xpath("//link[@rel='canonical']/@href")
     require(len(canonical) == 1 and urlsplit(urljoin(base, canonical[0])).path == content[42][code].strip("`"), code + " local canonical path")
     alternate = {item.get("hreflang"): urljoin(base, item.get("href")) for item in document.xpath("//link[@rel='alternate']")}

@@ -1,0 +1,18 @@
+# Portfolio refactoring
+
+Baseline is commit `8717044`. The review covered the three static pages, shared CSS and JavaScript, both WebP portrait sizes, the favicon, and the test runners against the requirements, architecture decisions, and prior T6 and debugging evidence.
+
+| Area | Before | After and benefit |
+| --- | --- | --- |
+| Locale navigation | HTML locale links, a separate JavaScript URL table, a hard-coded fragment list, and one listener per link. | One delegated listener reads the authored same-origin locale links. Fragment handling queries the actual main, section, and footer elements. One set of links controls native and enhanced navigation. Static checks verify the locale links at the site root and under a subdirectory. |
+| Shared CSS | The wordmark received a wrap rule that was immediately overridden. Project illustrations repeated positioning and empty pseudo-element content. Project cards declared transitions for colors they never change. | Flex wrapping applies to the containers that wrap. Illustration rules share those declarations and cards transition only their border. The stylesheet is 125 bytes larger after grouping, with fewer repeated declarations. |
+| Semantics and copy | The styled award, education, and skill lists relied on native list detection after removing visible markers. The English heading called the project-based topics academic subjects. | Explicit list roles preserve the intended semantics without changing layout. “Selected learning areas” matches the content and the Kazakh and Russian labels. The static inventory verifies all 64 keys. [WebKit list-role guidance](https://bugs.webkit.org/show_bug.cgi?id=170179) |
+| Favicon | Three PNG rasters inside a 4,648-byte ICO. | Recompressed to 4,606 bytes with pixel-identical 16, 32, and 48 px rasters. Both WebP portraits are unchanged. |
+
+## Regression results
+
+- Chrome 158.0.8127.108 and Edge 158.0.4370.45 passed all **43 browser checks** before and after, including 12 viewport/locale combinations, six language switches, focus and text resizing, reduced motion, storage failures, and JavaScript-off navigation. The focused disclosure, storage, and contact regression passed **10 of 10** checks. [Before browser output](testing-evidence/refactoring/before/browser-results.json) · [After browser output](testing-evidence/refactoring/after/browser-results.json) · [Focused regression](testing-evidence/refactoring/after/targeted-regression.json)
+- All six full-page screenshots retained their original dimensions. Kazakh and Russian were pixel-identical on desktop and mobile. The only changed pixels in English were within the learning-area heading. The static audit verified locale markup and links, absence of duplicate IDs, no candidate secrets, and restore of the original snapshot. [Comparison](testing-evidence/refactoring/comparison.txt) · [Static audit](testing-evidence/refactoring/after/static-run.txt)
+- The local cold-cache performance samples stayed below the target. Browser-reported transfer was about 0.5 KB lower per locale. Median LCP was 928→936 ms for Kazakh, 884→940 ms for Russian, and 908→924 ms for English. These runs establish local behavior and leave hosted performance BLOCKED. [Performance samples](testing-evidence/refactoring/after/browser-results.json)
+
+The three pages still serve directly from the existing static document root. There are no new site dependencies. The first usable archive and previous test results remain in the repository. The [traceability matrix](traceability.md) carries forward all eight blocked cases. Teacher checkpoints and deployment remain pending.

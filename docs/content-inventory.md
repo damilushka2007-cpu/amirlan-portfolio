@@ -57,7 +57,7 @@ Source for CI-14–CI-22 is Amirlan’s project brief. The hackathon and environ
 
 | Key | Placement or evidence | Kazakh (`kk`) | Russian (`ru`) | English (`en`) |
 | --- | --- | --- | --- | --- |
-| CI-48 | Subjects heading, `#subjects` | Таңдаулы оқу бағыттары | Избранные учебные направления | Selected academic subjects |
+| CI-48 | Subjects heading, `#subjects` | Таңдаулы оқу бағыттары | Избранные учебные направления | Selected learning areas |
 | CI-49 | Subjects introduction | Оқу жобалары арқылы қарастырған бағыттарым. | Темы, изученные в рамках учебных проектов. | Learning areas explored through academic projects. |
 | CI-50 | Subject area, Smart Campus and Gym Booking | Ақпараттық жүйелерді жобалау | Проектирование информационных систем | Information systems design |
 | CI-51 | Subject area, Expense Tracker | Деректерді ұйымдастыру және есепке алу | Организация и учёт данных | Data organization and tracking |

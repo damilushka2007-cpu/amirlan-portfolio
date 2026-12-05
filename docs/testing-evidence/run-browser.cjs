@@ -6,8 +6,8 @@ const http = require("node:http");
 const path = require("node:path");
 const { chromium } = require(process.env.T6_PLAYWRIGHT || "playwright");
 
-const evidence = __dirname;
-const site = path.resolve(evidence, "../../site");
+const evidence = path.resolve(process.env.T6_EVIDENCE_DIR || __dirname);
+const site = path.resolve(process.env.T6_SITE_DIR || path.join(__dirname, "../../site"));
 const screenshotDir = path.join(evidence, "screenshots");
 const languages = { kk: "/?lang=kk", ru: "/ru/", en: "/en/" };
 const labels = { kk: "Amirlan Akhmetzhan портреті", ru: "Портрет Amirlan Akhmetzhan", en: "Portrait of Amirlan Akhmetzhan" };

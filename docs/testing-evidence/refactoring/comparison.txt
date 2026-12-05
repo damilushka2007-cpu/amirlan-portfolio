@@ -1,0 +1,14 @@
+before {'Chrome': '158.0.8127.108', 'Edge': '158.0.4370.45'} {'PASS': 43, 'FAIL': 0}
+after {'Chrome': '158.0.8127.108', 'Edge': '158.0.4370.45'} {'PASS': 43, 'FAIL': 0}
+kk-desktop.png (1440, 3206) pixel-identical
+kk-mobile.png (780, 9918) pixel-identical
+ru-desktop.png (1440, 3206) pixel-identical
+ru-mobile.png (780, 9816) pixel-identical
+en-desktop.png (1440, 3160) changed pixels at (822, 1288, 978, 1306)
+en-mobile.png (780, 9504) changed pixels at (188, 3966, 500, 4003)
+site/assets/css/site.css 11773 -> 11898 bytes
+site/assets/js/locale.js 1780 -> 1834 bytes
+site/favicon.ico 4648 -> 4606 bytes
+All favicon rasters are identical: [(16, 16), (32, 32), (48, 48)]
+before local performance [('TC-16 kk local throttled performance sample', 928, 95531), ('TC-16 ru local throttled performance sample', 884, 95648), ('TC-16 en local throttled performance sample', 908, 93623)]
+after local performance [('TC-16 kk local throttled performance sample', 936, 95019), ('TC-16 ru local throttled performance sample', 940, 95136), ('TC-16 en local throttled performance sample', 924, 93108)]

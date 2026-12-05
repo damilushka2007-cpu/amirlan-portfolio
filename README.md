@@ -27,6 +27,7 @@ The three pages are [Kazakh](site/index.html), [Russian](site/ru/index.html), an
 | [docs/design.md](docs/design.md) | T3 architecture, responsive layout, localization, decision records, and editable sitemap, wireframes, and UML. |
 | [docs/traceability.md](docs/traceability.md) | Requirements-to-design mappings and the formal test plan. |
 | [docs/debugging.md](docs/debugging.md) | Defect fixes, before-and-after regression evidence, and verified source history. |
+| [docs/refactoring.md](docs/refactoring.md) | Refactoring decisions and measured browser and visual comparisons. |
 | [docs/implementation.md](docs/implementation.md) | Implementation, local verification, initial coding prompt, and snapshot details. |
 | [AGENTS.md](AGENTS.md) | Repository scope, conventions, commands, and acceptance rules for later work. |
 
