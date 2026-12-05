@@ -1,23 +1,41 @@
 # InfinityFree HTTPS release procedure
 
-**Status** Prepared for T7-R02 and T7-R06. Upload, final metadata, and hosted verification await an approved InfinityFree origin and deployment authorization.
+**Status** The package targets `https://amirlan-portfolio.free.nf`. The three document heads are ready. File Manager upload and hosted verification are pending.
 
-## Prepare the release
+## Release contents
 
-1. Complete the pending [owner and participant checks](ai-code-review.md#owner-and-participant-checklist) and record the outcome. Identify the reviewed Git revision and its restorable snapshot.
-2. Record the exact direct InfinityFree HTTPS origin once assigned. Set the canonical and four alternate declarations on each page using that origin and the exact paths below. Use query-free, fragment-free absolute HTTPS URLs in those head declarations. Keep the existing localized titles, descriptions, language declarations, relative assets, and native locale links. [InfinityFree certificate guidance](https://forum.infinityfree.com/t/changes-to-ssl-for-free-subdomains/110169) · [Google localized metadata guidance](https://developers.google.com/search/docs/specialty/international/localized-versions)
+Each HTML document has one self-canonical and the same four absolute, reciprocal alternates. Localized titles, descriptions, language declarations, relative assets, and native locale links are preserved. [Google localized metadata guidance](https://developers.google.com/search/docs/specialty/international/localized-versions)
 
-   | Declaration | Path appended to the approved origin |
-   | --- | --- |
-   | Kazakh self-canonical, `kk`, and `x-default` | `/` |
-   | Russian self-canonical and `ru` | `/ru/` |
-   | English self-canonical and `en` | `/en/` |
+| Declaration | HTTPS URL |
+| --- | --- |
+| Kazakh self-canonical, `kk`, and `x-default` | `https://amirlan-portfolio.free.nf/` |
+| Russian self-canonical and `ru` | `https://amirlan-portfolio.free.nf/ru/` |
+| English self-canonical and `en` | `https://amirlan-portfolio.free.nf/en/` |
 
-3. Confirm the browser renders the three candidate pages and that each contains one self-canonical and exactly one alternate for each of `kk`, `ru`, `en`, and `x-default`. The archived static runner was written for relative preview metadata. Review the absolute declarations separately against the approved origin.
-4. From the approved revision, upload the contents of `site/` to `htdocs`. Review the payload against `git ls-tree -r --name-only HEAD site`. The current payload is three HTML files, one CSS file, one JS file, two WebP derivatives, and the favicon. Keep documentation, test evidence, snapshots, portrait originals, Git files, and credentials outside `htdocs`.
+The ZIP contains exactly the eight files under `site/`. The archive starts at the document root:
+
+```text
+index.html
+favicon.ico
+ru/index.html
+en/index.html
+assets/css/site.css
+assets/js/locale.js
+assets/img/portrait-360.webp
+assets/img/portrait-720.webp
+```
+
+## Upload in InfinityFree File Manager
+
+1. Sign in to the [InfinityFree Client Area](https://dash.infinityfree.com/). Open the hosting account for `amirlan-portfolio.free.nf` and select **File Manager**.
+2. Open the `htdocs` document root for this domain. Depending on the account layout, the path is `/htdocs` or `/amirlan-portfolio.free.nf/htdocs`. Keep a local copy of any existing site files before replacing them. [InfinityFree document root guidance](https://forum.infinityfree.com/t/why-are-my-files-deleted-after-uploading-them/49310/)
+3. Inside `htdocs`, choose **Zip & Extract** and select `infinityfree-release.zip`. If ZIP upload fails, extract it locally and use **Upload** to upload the files. Create `ru`, `en`, `assets/css`, `assets/js`, and `assets/img` as needed and upload each file to its corresponding path. [InfinityFree ZIP upload behavior](https://forum.infinityfree.com/t/unzip-files-in-the-new-file-manager/116215/2)
+4. Refresh File Manager. Confirm `index.html` and `favicon.ico` are directly in `htdocs` and the other six files match the tree above. If an existing default page masks `index.html`, back it up and rename the placeholder. Keep the archive itself outside the public document root.
+5. Open `https://amirlan-portfolio.free.nf/`, `/ru/`, and `/en/` in a fresh browser session. Confirm the intended portfolio renders on each URL, the portraits and styling load, and the language links work. Record the upload outcome and complete the checks below. [InfinityFree HTTPS guidance](https://forum.infinityfree.com/t/changes-to-ssl-for-free-subdomains/110169)
 
 ## Verify the deployed release
 
+- **Local release evidence** The [static audit](testing-evidence/infinityfree-release/static-run.txt) verified all eight files, exact canonical and alternate values, UTF-8, relative assets and locale navigation, and served isolated copies of the release and the original snapshot. The [browser regressions](testing-evidence/infinityfree-release/browser-run.txt) passed 43 of 43 checks in Chrome 158.0.8127.108 and Edge 158.0.4370.45. The browser runs used loopback.
 - **TC-07** Use a normal browser to open the exact HTTPS URLs for all three languages. Confirm the page's HTML, UTF-8 response and rendered glyphs, localized title and description, self-canonical and reciprocal alternates. Save small source excerpts and final URLs for each locale.
 - **TC-19** Verify valid TLS, direct locale routes, fragments and explicit Kazakh (`/?lang=kk`), all same-origin assets, the uploaded file list, and absence of mixed content. Check desktop and mobile. In a clean browser session, record provider validation requests and cookies separately from site behavior. Confirm that a successful response served portfolio content. [InfinityFree browser validation guidance](https://forum.infinityfree.com/t/browser-security-system-features-and-limitations/49353)
 - **TC-16** Take three cold-cache mobile-profile samples per locale. Use 390 × 844 CSS px, 150 ms latency, 200,000 B/s down, 93,750 B/s up, and 4× CPU slowdown where available. Record browser version, each transfer and LCP sample, and observed provider overhead. Compare first-party transfer with 500 KiB and median LCP with 2.5 s. Capture first-visit provider validation separately so a challenge page cannot be measured as the portfolio.

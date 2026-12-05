@@ -19,6 +19,7 @@ from lxml import html
 ROOT = Path(__file__).resolve().parents[2]
 SITE = ROOT / "site"
 EVIDENCE = Path(__file__).resolve().parent
+RELEASE_ORIGIN = "https://amirlan-portfolio.free.nf"
 LOCALES = {"kk": "/", "ru": "/ru/", "en": "/en/"}
 WEB_FILES = {
     "index.html", "ru/index.html", "en/index.html", "favicon.ico",
@@ -157,9 +158,13 @@ def audit_locale(code, location, content):
         require(len(document.xpath(f"//*[self::ul or self::ol][{by_class(name)}][@role='list']")) == 1,
                 code + " list semantics for " + name)
     canonical = document.xpath("//link[@rel='canonical']/@href")
-    require(len(canonical) == 1 and urlsplit(urljoin(base, canonical[0])).path == content[42][code].strip("`"), code + " local canonical path")
-    alternate = {item.get("hreflang"): urljoin(base, item.get("href")) for item in document.xpath("//link[@rel='alternate']")}
-    require(alternate == {key: test_origin + route for key, route in {**LOCALES, "x-default": "/"}.items()}, code + " alternate links")
+    canonical_path = content[42][code].strip("`")
+    require(canonical_path == LOCALES[code] and canonical == [RELEASE_ORIGIN + canonical_path],
+            code + " release self-canonical URL")
+    alternate_links = document.xpath("//link[@rel='alternate']")
+    alternate = {item.get("hreflang"): item.get("href") for item in alternate_links}
+    expected_alternate = {key: RELEASE_ORIGIN + route for key, route in {**LOCALES, "x-default": "/"}.items()}
+    require(len(alternate_links) == 4 and alternate == expected_alternate, code + " release reciprocal alternate URLs")
     require(set(document.xpath("//a[starts-with(@href,'https://')]/@href")) == CONTACT_URLS, code + " external destinations")
     for link in document.xpath("//a/@href"):
         if link.startswith("#"):
@@ -169,12 +174,14 @@ def audit_locale(code, location, content):
     for matcher in document.xpath("//img/@srcset"):
         assets.extend(candidate.strip().split()[0] for candidate in matcher.split(","))
     for asset in assets:
-        require(not asset.startswith(("/", "http:", "https:")), code + " asset path must be relative")
+        asset_url = urlsplit(asset)
+        require(not (asset_url.scheme or asset_url.netloc or asset.startswith("/")), code + " asset path must be relative")
         require((SITE / urlsplit(urljoin(base, asset)).path.lstrip("/")).is_file(), code + " asset missing: " + asset)
     require("http://" not in raw, code + " insecure embedded URL")
     form_fields(document, code)
     print(f"{code}: 60 direct inventory keys and 4 split equivalents (CI-16/17/21/22); "
-          f"5 projects, {len(assets)} asset references, valid IDs, exact contact links, UTF-8 and local alternate metadata.")
+          f"5 projects, {len(assets)} relative asset references, valid IDs, exact contact links, UTF-8, "
+          "a release self-canonical and 4 reciprocal HTTPS alternates.")
 
 
 def scan_bytes(name, data, counts):

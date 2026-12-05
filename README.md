@@ -36,6 +36,6 @@ The three pages are [Kazakh](site/index.html), [Russian](site/ru/index.html), an
 
 ## Release scope
 
-The first usable repository snapshot is `snapshots/first-usable-implementation.zip`. The deployable root is `site/`. Upload only its contents after approval and use the actual InfinityFree HTTPS origin for final canonical and alternate metadata. [InfinityFree release procedure](docs/infinityfree-release.md)
+The first usable repository snapshot is `snapshots/first-usable-implementation.zip`. The deployable root is `site/`, and its locale metadata targets `https://amirlan-portfolio.free.nf`. The release ZIP contains only the eight site files. [InfinityFree File Manager instructions](docs/infinityfree-release.md#upload-in-infinityfree-file-manager)
 
 Assignment source is *Lesson 14[YV] - AI-driven Software Engineering - TSIS 01.pdf*. The final submission and deadline are documented in the [backlog](docs/backlog.md#evidence-and-submission).
