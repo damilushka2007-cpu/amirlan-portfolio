@@ -3,7 +3,7 @@
 **Run date** 2026-12-05, Asia/Qyzylorda  
 **Scope** Read-only review of the local static site, repository text and first usable snapshot, browser network and persistence, and the two supplied professional link destinations. Public hosting controls remain unverified.
 
-## Review results
+## Original T6 review results
 
 | Area | Expected | Observed |
 | --- | --- | --- |
@@ -17,3 +17,7 @@
 | Backup and change history | Restore the static site and track meaningful Git versions. | Restored the first usable ZIP and served a clean copy of the current site with all retained assets. Zero reachable commits were present. DEF-02 remains open. [Static output](testing-evidence/static-run.txt) · [Defect log](defect-log.md) |
 
 The checks covered the actual site and its current static architecture. The pattern scan is limited to the stated scope and signatures. It provides no coverage for provider credentials, account settings, or data outside the repository. No third-party profile received test data beyond ordinary HTTPS requests to its supplied public URL.
+
+## Debugging follow-up
+
+The localized disclosure now matches tested storage behavior. The public Contact section contains GitHub, LinkedIn, and a username-only Telegram destination. No phone-bearing link remains, and the signed-out Telegram preview showed no phone number. The first Git commits were created after removal of the phone-bearing URL and use a no-reply address. The [debugging report](debugging.md) and [regression outputs](testing-evidence/debugging/after-browser.json) record the observed results. LinkedIn public visibility and hosted security checks remain blocked.

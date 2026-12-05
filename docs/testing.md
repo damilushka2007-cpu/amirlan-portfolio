@@ -4,6 +4,8 @@
 **Subject** The current local `site/` tree with the approved portrait, plus the first usable archive for the portrait-withheld and restore checks.  
 **Result** 21 planned cases assessed. **11 PASS, 2 FAIL, 8 BLOCKED, 0 NOT RUN.** The 43 passing browser subchecks include local portions of formally blocked cases. No application fixes were applied.
 
+These figures describe the original T6 run. The [debugging report](debugging.md) records the later fixes and regression checks.
+
 ## Environment and method
 
 - Ran Playwright on Windows with Chrome 158.0.8127.38 and Edge 158.0.4370.45. The separate snapshot and link-routing run used Chrome 158.0.8127.108. Each run records the version it observed.

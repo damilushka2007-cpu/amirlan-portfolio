@@ -1,0 +1,2 @@
+afff303af6f95b1575a4b370b6cd491590e56b5b  author 2026-12-05T14:09:49+05:00  committed 2026-12-05T14:09:49+05:00  Clarify locale persistence when browser storage is unavailable
+1e10bd0a55cfb7bd65e643c10ee65f16f3fd190d  author 2026-12-05T14:09:01+05:00  committed 2026-12-05T14:09:01+05:00  Establish portfolio baseline with approved contact links

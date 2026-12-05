@@ -50,6 +50,8 @@ Likelihood and impact below are qualitative planning estimates before controls. 
 
 The site directs professional enquiries to LinkedIn and makes GitHub available for reviewing work. The Telegram link uses the supplied public username. Its signed-out preview returned HTTP 200 and displayed no phone number. Telegram account settings govern information visible to signed-in users. [Telegram username and phone privacy guidance](https://telegram.org/faq#q-if-someone-finds-me-by-username-messages-and-i-reply-will-they-know-my-number)
 
+The privacy statement covers both storage outcomes. When JavaScript and browser storage are available, the selected language can be saved locally. In denied-storage and JavaScript-off tests, visitors could still choose a language and the site retained no preference for new visits. [Regression evidence](testing-evidence/debugging/after-browser.json)
+
 The future deployable set consists of reviewed static pages and their public assets. Check page source, metadata, comments, file lists, image derivatives, and repository history before public release. Teacher feedback, personal documents, originals, course evidence, and deployment credentials remain outside the web root. Inspect a fresh browser visit to tell site-authored requests and storage apart from any provider behavior, then review the [draft public privacy statement](content-inventory.md#career-contact-and-privacy) against what is observed.
 
 Source of privacy and ethics obligations is the TSIS #01 brief, pp. 10–11, 20–21, 29, and 44.
