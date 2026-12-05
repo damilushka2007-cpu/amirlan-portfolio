@@ -2,7 +2,7 @@
 
 Amirlan Akhmetzhan’s **TSIS #01 — Vibe-Coded Personal Website** presents his Information Systems studies at Kazakh-British Technical University, interests, achievements, five academic projects, and AI Developer career goal in Kazakh, Russian, and English.
 
-**Current status** The build includes Amirlan’s approved portrait. All five teacher checkpoints and hosting deployment remain pending. [Publication audit](docs/publication-audit.md)
+**Current status** The [InfinityFree site](https://amirlan-portfolio.free.nf/) is live. The provider-redirect fix awaits re-upload and public retesting. All five teacher checkpoints remain pending. [T8 deployment record](docs/deployment.md)
 
 ## Local preview
 

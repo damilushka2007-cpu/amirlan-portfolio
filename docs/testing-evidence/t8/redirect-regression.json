@@ -1,0 +1,296 @@
+{
+  "host": "https://amirlan-portfolio.free.nf",
+  "started": "2026-12-05T10:44:11.526Z",
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "mode": "deployed-unmodified",
+      "preferred": "ru",
+      "saved": {
+        "url": "https://amirlan-portfolio.free.nf/ru/",
+        "lang": "ru",
+        "stored": "ru",
+        "referrer": "https://amirlan-portfolio.free.nf/?lang=kk",
+        "navigation": "navigate"
+      },
+      "warm": {
+        "url": "https://amirlan-portfolio.free.nf/ru/",
+        "lang": "ru",
+        "stored": "ru",
+        "referrer": "https://amirlan-portfolio.free.nf/",
+        "navigation": "navigate"
+      },
+      "returned": {
+        "url": "https://amirlan-portfolio.free.nf/?i=1",
+        "lang": "kk",
+        "stored": "ru",
+        "referrer": "https://amirlan-portfolio.free.nf/",
+        "navigation": "navigate"
+      },
+      "providerChain": [
+        {
+          "url": "https://amirlan-portfolio.free.nf/",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/aes.js",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "status": 200
+        }
+      ],
+      "controls": [
+        {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "lang": "kk",
+          "stored": "ru",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?lang=kk",
+          "lang": "kk",
+          "stored": "ru",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?t8=explicit",
+          "lang": "kk",
+          "stored": "ru",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/#projects",
+          "lang": "kk",
+          "stored": "ru",
+          "referrer": "",
+          "navigation": "navigate"
+        }
+      ],
+      "historyReload": "PASS"
+    },
+    {
+      "mode": "deployed-unmodified",
+      "preferred": "en",
+      "saved": {
+        "url": "https://amirlan-portfolio.free.nf/en/",
+        "lang": "en",
+        "stored": "en",
+        "referrer": "https://amirlan-portfolio.free.nf/?lang=kk",
+        "navigation": "navigate"
+      },
+      "warm": {
+        "url": "https://amirlan-portfolio.free.nf/en/",
+        "lang": "en",
+        "stored": "en",
+        "referrer": "https://amirlan-portfolio.free.nf/",
+        "navigation": "navigate"
+      },
+      "returned": {
+        "url": "https://amirlan-portfolio.free.nf/?i=1",
+        "lang": "kk",
+        "stored": "en",
+        "referrer": "https://amirlan-portfolio.free.nf/",
+        "navigation": "navigate"
+      },
+      "providerChain": [
+        {
+          "url": "https://amirlan-portfolio.free.nf/",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/aes.js",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "status": 200
+        }
+      ],
+      "controls": [
+        {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "lang": "kk",
+          "stored": "en",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?lang=kk",
+          "lang": "kk",
+          "stored": "en",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?t8=explicit",
+          "lang": "kk",
+          "stored": "en",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/#projects",
+          "lang": "kk",
+          "stored": "en",
+          "referrer": "",
+          "navigation": "navigate"
+        }
+      ],
+      "historyReload": "PASS"
+    },
+    {
+      "mode": "candidate-script-override",
+      "preferred": "ru",
+      "saved": {
+        "url": "https://amirlan-portfolio.free.nf/ru/",
+        "lang": "ru",
+        "stored": "ru",
+        "referrer": "https://amirlan-portfolio.free.nf/?lang=kk",
+        "navigation": "navigate"
+      },
+      "warm": {
+        "url": "https://amirlan-portfolio.free.nf/ru/",
+        "lang": "ru",
+        "stored": "ru",
+        "referrer": "https://amirlan-portfolio.free.nf/",
+        "navigation": "navigate"
+      },
+      "returned": {
+        "url": "https://amirlan-portfolio.free.nf/ru/",
+        "lang": "ru",
+        "stored": "ru",
+        "referrer": "https://amirlan-portfolio.free.nf/?i=1",
+        "navigation": "navigate"
+      },
+      "providerChain": [
+        {
+          "url": "https://amirlan-portfolio.free.nf/",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/aes.js",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/ru/",
+          "status": 200
+        }
+      ],
+      "controls": [
+        {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "lang": "kk",
+          "stored": "ru",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?lang=kk",
+          "lang": "kk",
+          "stored": "ru",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?t8=explicit",
+          "lang": "kk",
+          "stored": "ru",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/#projects",
+          "lang": "kk",
+          "stored": "ru",
+          "referrer": "",
+          "navigation": "navigate"
+        }
+      ],
+      "historyReload": "PASS"
+    },
+    {
+      "mode": "candidate-script-override",
+      "preferred": "en",
+      "saved": {
+        "url": "https://amirlan-portfolio.free.nf/en/",
+        "lang": "en",
+        "stored": "en",
+        "referrer": "https://amirlan-portfolio.free.nf/?lang=kk",
+        "navigation": "navigate"
+      },
+      "warm": {
+        "url": "https://amirlan-portfolio.free.nf/en/",
+        "lang": "en",
+        "stored": "en",
+        "referrer": "https://amirlan-portfolio.free.nf/",
+        "navigation": "navigate"
+      },
+      "returned": {
+        "url": "https://amirlan-portfolio.free.nf/en/",
+        "lang": "en",
+        "stored": "en",
+        "referrer": "https://amirlan-portfolio.free.nf/?i=1",
+        "navigation": "navigate"
+      },
+      "providerChain": [
+        {
+          "url": "https://amirlan-portfolio.free.nf/",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/aes.js",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "status": 200
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/en/",
+          "status": 200
+        }
+      ],
+      "controls": [
+        {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "lang": "kk",
+          "stored": "en",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?lang=kk",
+          "lang": "kk",
+          "stored": "en",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/?t8=explicit",
+          "lang": "kk",
+          "stored": "en",
+          "referrer": "",
+          "navigation": "navigate"
+        },
+        {
+          "url": "https://amirlan-portfolio.free.nf/#projects",
+          "lang": "kk",
+          "stored": "en",
+          "referrer": "",
+          "navigation": "navigate"
+        }
+      ],
+      "historyReload": "PASS"
+    }
+  ],
+  "finished": "2026-12-05T10:44:45.551Z"
+}

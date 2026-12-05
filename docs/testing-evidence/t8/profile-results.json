@@ -1,0 +1,121 @@
+{
+  "at": "2026-12-05T10:44:58.720Z",
+  "activations": [
+    {
+      "lang": "kk",
+      "service": "GitHub",
+      "target": "https://github.com/damilushka2007-cpu",
+      "referrerSent": false
+    },
+    {
+      "lang": "kk",
+      "service": "LinkedIn",
+      "target": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+      "referrerSent": false
+    },
+    {
+      "lang": "kk",
+      "service": "Telegram",
+      "target": "https://t.me/Damilushka2007",
+      "referrerSent": false
+    },
+    {
+      "lang": "ru",
+      "service": "GitHub",
+      "target": "https://github.com/damilushka2007-cpu",
+      "referrerSent": false
+    },
+    {
+      "lang": "ru",
+      "service": "LinkedIn",
+      "target": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+      "referrerSent": false
+    },
+    {
+      "lang": "ru",
+      "service": "Telegram",
+      "target": "https://t.me/Damilushka2007",
+      "referrerSent": false
+    },
+    {
+      "lang": "en",
+      "service": "GitHub",
+      "target": "https://github.com/damilushka2007-cpu",
+      "referrerSent": false
+    },
+    {
+      "lang": "en",
+      "service": "LinkedIn",
+      "target": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+      "referrerSent": false
+    },
+    {
+      "lang": "en",
+      "service": "Telegram",
+      "target": "https://t.me/Damilushka2007",
+      "referrerSent": false
+    }
+  ],
+  "publicDestinations": {
+    "GitHub": {
+      "target": "https://github.com/damilushka2007-cpu",
+      "documentResponses": [
+        {
+          "status": 200,
+          "url": "https://github.com/damilushka2007-cpu"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://github.com/damilushka2007-cpu",
+      "visible": {
+        "title": "damilushka2007-cpu (Amirlan Akhmetzhan) · GitHub",
+        "headings": [
+          "Amirlan Akhmetzhan\ndamilushka2007-cpu",
+          "Block or report damilushka2007-cpu"
+        ],
+        "loginPath": false,
+        "phoneLink": false,
+        "phoneShown": false
+      }
+    },
+    "LinkedIn": {
+      "target": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+      "documentResponses": [
+        {
+          "status": 999,
+          "url": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452"
+        },
+        {
+          "status": 200,
+          "url": "https://www.linkedin.com/authwall"
+        }
+      ],
+      "status": 999,
+      "finalUrl": "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    "Telegram": {
+      "target": "https://t.me/Damilushka2007",
+      "documentResponses": [
+        {
+          "status": 200,
+          "url": "https://t.me/Damilushka2007"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://t.me/Damilushka2007",
+      "visible": {
+        "title": "Telegram: Contact @Damilushka2007",
+        "headings": [
+          "A",
+          "@Damilushka2007"
+        ],
+        "loginPath": false,
+        "phoneLink": false,
+        "phoneShown": false
+      }
+    }
+  },
+  "noMessagesSent": true,
+  "redaction": "Ephemeral LinkedIn authentication redirect query values were excluded."
+}

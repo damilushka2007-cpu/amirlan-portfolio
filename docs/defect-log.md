@@ -26,3 +26,10 @@
 ## Blocked verifications
 
 LinkedIn again returned HTTP 999 to the signed-out probe. Local activation passed and public visibility remains unverified. See the [debugging report](debugging.md#remaining-blockers) for the full list of pending prerequisites.
+
+## DEF-03 — Provider revalidation can ignore the saved language
+
+- **Impact** Medium for FR-08 and AC-21. Returning visitors can see Kazakh even while a supported Russian or English preference is still present.
+- **Observed on InfinityFree** On the deployed `da5a11e` release, choose Russian or English, delete only the test session’s `__test` cookie, disable caching, then open the root. The provider serves `/aes.js` and redirects to `/?i=1`. Both stored codes remained valid, but the Kazakh page stayed visible. The address-bar, fragment, reload, and history controls behaved as expected.
+- **Fix and regression** Commit `55b950e` recognizes the exact observed provider return on the assigned HTTPS origin, with the bare root as referrer and no fragment. Both Russian and English restored with the new script in a browser-only override against the real provider. Explicit query, fragment, reload, and Back controls passed. [Before and after](testing-evidence/t8/redirect-regression.json)
+- **Hosted disposition** FAIL on the uploaded release. The corrected file is in the updated eight-file ZIP. Public verification must be repeated after the owner re-uploads the file. [Deployment record](deployment.md#re-upload-and-public-retest)

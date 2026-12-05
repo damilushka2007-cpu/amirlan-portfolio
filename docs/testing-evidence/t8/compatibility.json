@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-05T10:46:37.122Z",
+  "results": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.108",
+      "firstVisit": "https://amirlan-portfolio.free.nf/?i=1",
+      "journeys": [
+        {
+          "route": "/?lang=kk",
+          "next": "https://amirlan-portfolio.free.nf/en/#projects"
+        },
+        {
+          "route": "/ru/",
+          "next": "https://amirlan-portfolio.free.nf/en/#projects"
+        },
+        {
+          "route": "/en/",
+          "next": "https://amirlan-portfolio.free.nf/ru/#projects"
+        }
+      ],
+      "scriptErrors": []
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "firstVisit": "https://amirlan-portfolio.free.nf/?i=1",
+      "journeys": [
+        {
+          "route": "/?lang=kk",
+          "next": "https://amirlan-portfolio.free.nf/en/#projects"
+        },
+        {
+          "route": "/ru/",
+          "next": "https://amirlan-portfolio.free.nf/en/#projects"
+        },
+        {
+          "route": "/en/",
+          "next": "https://amirlan-portfolio.free.nf/ru/#projects"
+        }
+      ],
+      "scriptErrors": []
+    },
+    {
+      "browser": "Firefox",
+      "version": "159.0",
+      "firstVisit": "https://amirlan-portfolio.free.nf/?i=1",
+      "journeys": [
+        {
+          "route": "/?lang=kk",
+          "next": "https://amirlan-portfolio.free.nf/en/#projects"
+        },
+        {
+          "route": "/ru/",
+          "next": "https://amirlan-portfolio.free.nf/en/#projects"
+        },
+        {
+          "route": "/en/",
+          "next": "https://amirlan-portfolio.free.nf/ru/#projects"
+        }
+      ],
+      "scriptErrors": []
+    }
+  ],
+  "noScriptCold": {
+    "status": 200,
+    "portfolioLoaded": false,
+    "providerChallengeScript": true
+  },
+  "noScriptValidated": {
+    "portfolioLoaded": true,
+    "languageSwitch": "https://amirlan-portfolio.free.nf/ru/",
+    "note": "Same browser validation cookie, JavaScript disabled after validation."
+  }
+}

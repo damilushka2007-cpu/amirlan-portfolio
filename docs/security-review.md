@@ -21,3 +21,17 @@ The checks covered the actual site and its current static architecture. The patt
 ## Debugging follow-up
 
 The localized disclosure now matches tested storage behavior. The public Contact section contains GitHub, LinkedIn, and a username-only Telegram destination. No phone-bearing link remains, and the signed-out Telegram preview showed no phone number. The first Git commits were created after removal of the phone-bearing URL and use a no-reply address. The [debugging report](debugging.md) and [regression outputs](testing-evidence/debugging/after-browser.json) record the observed results. LinkedIn public visibility and hosted security checks remain blocked.
+
+## T8 hosted security review
+
+**Date** 2026-12-05, Asia/Qyzylorda. **Scope** The public HTTPS portfolio, same-origin network activity, signed-out contact destinations, and the shipped release files. [Hosted observations and hashes](testing-evidence/t8/hosted-results.json)
+
+| Check | Observed result |
+| --- | --- |
+| Certificate and mixed content | Chrome trusted the certificate and negotiated TLS 1.3. The portfolio requested only same-origin HTTPS resources, with no observed mixed-content warnings. The deployment record contains the certificate validity interval. |
+| Release contents | The eight allowed public HTTP 200 responses matched the audited Git blobs. The release ZIP and repository checks exclude credentials, the original portrait, private backups, and course records from the web root. The private server listing was outside the public test. |
+| Provider storage | The InfinityFree challenge requested `/aes.js` and created its `__test` cookie. The observed cookie was host-scoped, `SameSite=Lax`, with `Secure` and `HttpOnly` unset. The application does not set this cookie. |
+| Application storage and contact | The only tested site-managed key was `amirlan-portfolio.locale`. The portfolio made same-origin GETs, displayed no forms, and initiated no third-party calls on load. The signed-out public Telegram preview showed the supplied username without a phone link or number. LinkedIn required sign-in to verify the profile. No messages were sent. |
+| Redirect boundary | Provider cookie renewal caused a saved language to be ignored on the live release. The candidate restores only when the exact production root receives the observed `?i=1` query with the bare root as referrer. Explicit routes and queries, fragments, reloads, and Back retain their existing behavior. The patched script was tested in a local browser override and still needs the hosted re-upload. [Before and after](testing-evidence/t8/redirect-regression.json) |
+
+InfinityFree’s first-visit browser validation can prevent fresh no-script clients and automated HTTP clients from reaching the application. The observed restriction belongs to the provider layer. [InfinityFree browser validation](https://forum.infinityfree.com/t/browser-security-system-features-and-limitations/49353)

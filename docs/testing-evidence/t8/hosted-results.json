@@ -1,0 +1,1106 @@
+{
+  "origin": "https://amirlan-portfolio.free.nf",
+  "release": "da5a11e548b3d60ce5bbf15309e49c59e05a39fa",
+  "started": "2026-12-05T10:43:19.866Z",
+  "results": [
+    {
+      "name": "TC-19 public responses and release hashes",
+      "status": "PASS",
+      "observed": {
+        "arrival": {
+          "url": "https://amirlan-portfolio.free.nf/?i=1",
+          "elapsedMs": 1724,
+          "trace": [
+            {
+              "url": "https://amirlan-portfolio.free.nf/",
+              "status": 200,
+              "type": "document"
+            },
+            {
+              "url": "https://amirlan-portfolio.free.nf/aes.js",
+              "status": 200,
+              "type": "script"
+            },
+            {
+              "url": "https://amirlan-portfolio.free.nf/?i=1",
+              "status": 200,
+              "type": "document"
+            },
+            {
+              "url": "https://amirlan-portfolio.free.nf/assets/css/site.css",
+              "status": 200,
+              "type": "stylesheet"
+            },
+            {
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-360.webp",
+              "status": 200,
+              "type": "image"
+            },
+            {
+              "url": "https://amirlan-portfolio.free.nf/assets/js/locale.js",
+              "status": 200,
+              "type": "script"
+            }
+          ],
+          "storage": [],
+          "cookies": [
+            {
+              "name": "__test",
+              "domain": "amirlan-portfolio.free.nf",
+              "httpOnly": false,
+              "secure": false,
+              "sameSite": "Lax"
+            }
+          ]
+        },
+        "checked": {
+          "/": {
+            "status": 200,
+            "contentType": "text/html; charset=UTF-8",
+            "bytes": 10913,
+            "sha256": "bc91568d1601a87e82f79c531222f99f579782e0fef9dc0af90080e77e7569b9"
+          },
+          "/ru/": {
+            "status": 200,
+            "contentType": "text/html; charset=UTF-8",
+            "bytes": 11029,
+            "sha256": "459ce17c1e4f4b3eef99dcf4272f0bc70887e8febc0dad6b393f2245f410e183"
+          },
+          "/en/": {
+            "status": 200,
+            "contentType": "text/html; charset=UTF-8",
+            "bytes": 9001,
+            "sha256": "4e5a64e48c6efebf22b3d686d325a7bd4a2c89a2faba584dfd02369956a788eb"
+          },
+          "/favicon.ico": {
+            "status": 200,
+            "contentType": "image/x-icon",
+            "bytes": 4606,
+            "sha256": "d35012b49b5ea651baff54e92a94675b8f43db33abe1d72eb643cfdfc3f4eef8"
+          },
+          "/assets/css/site.css": {
+            "status": 200,
+            "contentType": "text/css",
+            "bytes": 11898,
+            "sha256": "090a8568d0942017a1cb4c38a3bbedbb6e8a2b5deff56b24928b0d7526108e40"
+          },
+          "/assets/js/locale.js": {
+            "status": 200,
+            "contentType": "application/javascript",
+            "bytes": 1834,
+            "sha256": "cf66c5fc59e06162b55b9226f848c455ce1fd0197dfbf883f680a13cfdbc366b"
+          },
+          "/assets/img/portrait-360.webp": {
+            "status": 200,
+            "contentType": "image/webp",
+            "bytes": 19816,
+            "sha256": "8a2d9a3929a585e85171dafbf5f500135c7c4b73bd968b06db511363947f5031"
+          },
+          "/assets/img/portrait-720.webp": {
+            "status": 200,
+            "contentType": "image/webp",
+            "bytes": 64428,
+            "sha256": "21b8cfc896dd5bd00be1fd1899679211be88c5bdd87a113d34f70fd9a7cef6a9"
+          }
+        },
+        "tls": {
+          "issuer": "YE2",
+          "protocol": "TLS 1.3",
+          "subjectName": "free.nf",
+          "validFrom": 1795317328,
+          "validTo": 1803093327
+        },
+        "providerRequests": [
+          "https://amirlan-portfolio.free.nf/",
+          "https://amirlan-portfolio.free.nf/aes.js",
+          "https://amirlan-portfolio.free.nf/?i=1",
+          "https://amirlan-portfolio.free.nf/assets/css/site.css",
+          "https://amirlan-portfolio.free.nf/assets/js/locale.js",
+          "https://amirlan-portfolio.free.nf/assets/img/portrait-360.webp",
+          "https://amirlan-portfolio.free.nf/en/"
+        ],
+        "securityHeaders": {
+          "server": "openresty",
+          "content-type": "text/html; charset=UTF-8"
+        },
+        "sessionNoThirdParty": true,
+        "issues": []
+      }
+    },
+    {
+      "name": "TC-03/06/07/09/14 hosted kk",
+      "status": "PASS",
+      "observed": [
+        {
+          "viewport": {
+            "lang": "kk",
+            "width": 320,
+            "scrollWidth": 320,
+            "img": {
+              "width": 272,
+              "alt": "Amirlan Akhmetzhan портреті",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-720.webp",
+              "box": {
+                "top": 616.78125,
+                "left": 24.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 256.1875,
+              "left": 16
+            }
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/?i=1"
+        },
+        {
+          "viewport": {
+            "lang": "kk",
+            "width": 390,
+            "scrollWidth": 390,
+            "img": {
+              "width": 336,
+              "alt": "Amirlan Akhmetzhan портреті",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-720.webp",
+              "box": {
+                "top": 532.328125,
+                "left": 27.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 256.1875,
+              "left": 16
+            }
+          },
+          "source": {
+            "locale": "kk",
+            "charset": "UTF-8",
+            "title": "Amirlan Akhmetzhan — Портфолио",
+            "description": "ҚБТУ-да ақпараттық жүйелер мамандығы бойынша оқитын 2-курс студенті Amirlan Akhmetzhan-ның портфолиосы. Оқу жобалары, жетістіктері және кәсіби мақсаты.",
+            "canon": [
+              "https://amirlan-portfolio.free.nf/"
+            ],
+            "links": [
+              [
+                "kk",
+                "https://amirlan-portfolio.free.nf/"
+              ],
+              [
+                "ru",
+                "https://amirlan-portfolio.free.nf/ru/"
+              ],
+              [
+                "en",
+                "https://amirlan-portfolio.free.nf/en/"
+              ],
+              [
+                "x-default",
+                "https://amirlan-portfolio.free.nf/"
+              ]
+            ],
+            "active": "kk",
+            "headings": [
+              "Мен туралы",
+              "Білім",
+              "Жобалар",
+              "Болашақ жоспарлар",
+              "Байланыс"
+            ],
+            "projects": [
+              "Кампустағы бос аудиторияларды тексеру",
+              "Спортзалдағы жаттығуларды брондау жүйесі",
+              "Шығындарды есепке алу құралы",
+              "Ботайға 3D виртуалды саяхат",
+              "ALEM смартфонының тұжырымдамасы"
+            ],
+            "subjectCount": 3,
+            "skillCount": 3,
+            "linksOnly": true,
+            "contact": [
+              [
+                "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+                "noreferrer"
+              ],
+              [
+                "https://github.com/damilushka2007-cpu",
+                "noreferrer"
+              ],
+              [
+                "https://t.me/Damilushka2007",
+                "noreferrer"
+              ]
+            ],
+            "noReplacement": true
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/?i=1",
+          "file": "kk-mobile.png"
+        },
+        {
+          "viewport": {
+            "lang": "kk",
+            "width": 768,
+            "scrollWidth": 768,
+            "img": {
+              "width": 336,
+              "alt": "Amirlan Akhmetzhan портреті",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-360.webp",
+              "box": {
+                "top": 507.15625,
+                "left": 216.171875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 200.96875,
+              "left": 30.71875
+            }
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/?i=1"
+        },
+        {
+          "viewport": {
+            "lang": "kk",
+            "width": 1440,
+            "scrollWidth": 1440,
+            "img": {
+              "width": 336,
+              "alt": "Amirlan Akhmetzhan портреті",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-360.webp",
+              "box": {
+                "top": 165.171875,
+                "left": 968.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 204.640625,
+              "left": 128
+            }
+          },
+          "source": {
+            "locale": "kk",
+            "charset": "UTF-8",
+            "title": "Amirlan Akhmetzhan — Портфолио",
+            "description": "ҚБТУ-да ақпараттық жүйелер мамандығы бойынша оқитын 2-курс студенті Amirlan Akhmetzhan-ның портфолиосы. Оқу жобалары, жетістіктері және кәсіби мақсаты.",
+            "canon": [
+              "https://amirlan-portfolio.free.nf/"
+            ],
+            "links": [
+              [
+                "kk",
+                "https://amirlan-portfolio.free.nf/"
+              ],
+              [
+                "ru",
+                "https://amirlan-portfolio.free.nf/ru/"
+              ],
+              [
+                "en",
+                "https://amirlan-portfolio.free.nf/en/"
+              ],
+              [
+                "x-default",
+                "https://amirlan-portfolio.free.nf/"
+              ]
+            ],
+            "active": "kk",
+            "headings": [
+              "Мен туралы",
+              "Білім",
+              "Жобалар",
+              "Болашақ жоспарлар",
+              "Байланыс"
+            ],
+            "projects": [
+              "Кампустағы бос аудиторияларды тексеру",
+              "Спортзалдағы жаттығуларды брондау жүйесі",
+              "Шығындарды есепке алу құралы",
+              "Ботайға 3D виртуалды саяхат",
+              "ALEM смартфонының тұжырымдамасы"
+            ],
+            "subjectCount": 3,
+            "skillCount": 3,
+            "linksOnly": true,
+            "contact": [
+              [
+                "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+                "noreferrer"
+              ],
+              [
+                "https://github.com/damilushka2007-cpu",
+                "noreferrer"
+              ],
+              [
+                "https://t.me/Damilushka2007",
+                "noreferrer"
+              ]
+            ],
+            "noReplacement": true
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/?i=1",
+          "file": "kk-desktop.png"
+        }
+      ]
+    },
+    {
+      "name": "TC-10/15 hosted kk",
+      "status": "PASS",
+      "observed": {
+        "skipLinkFocus": {
+          "style": "solid",
+          "width": "3px"
+        },
+        "axe": "4.14.0",
+        "violations": [],
+        "manualContrast": [
+          "color-contrast"
+        ],
+        "text200PercentNoOverflow": true,
+        "reducedMotionScroll": "auto"
+      }
+    },
+    {
+      "name": "TC-03/06/07/09/14 hosted ru",
+      "status": "PASS",
+      "observed": [
+        {
+          "viewport": {
+            "lang": "ru",
+            "width": 320,
+            "scrollWidth": 320,
+            "img": {
+              "width": 272,
+              "alt": "Портрет Amirlan Akhmetzhan",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-720.webp",
+              "box": {
+                "top": 621.3125,
+                "left": 24.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 260.71875,
+              "left": 16
+            }
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/ru/?i=1"
+        },
+        {
+          "viewport": {
+            "lang": "ru",
+            "width": 390,
+            "scrollWidth": 390,
+            "img": {
+              "width": 336,
+              "alt": "Портрет Amirlan Akhmetzhan",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-720.webp",
+              "box": {
+                "top": 532.328125,
+                "left": 27.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 256.1875,
+              "left": 16
+            }
+          },
+          "source": {
+            "locale": "ru",
+            "charset": "UTF-8",
+            "title": "Amirlan Akhmetzhan — Портфолио",
+            "description": "Портфолио Amirlan Akhmetzhan, студента второго курса КБТУ по специальности «Информационные системы». Учебные проекты, достижения и карьерная цель.",
+            "canon": [
+              "https://amirlan-portfolio.free.nf/ru/"
+            ],
+            "links": [
+              [
+                "kk",
+                "https://amirlan-portfolio.free.nf/"
+              ],
+              [
+                "ru",
+                "https://amirlan-portfolio.free.nf/ru/"
+              ],
+              [
+                "en",
+                "https://amirlan-portfolio.free.nf/en/"
+              ],
+              [
+                "x-default",
+                "https://amirlan-portfolio.free.nf/"
+              ]
+            ],
+            "active": "ru",
+            "headings": [
+              "Обо мне",
+              "Образование",
+              "Проекты",
+              "Планы на будущее",
+              "Контакты"
+            ],
+            "projects": [
+              "Проверка доступности аудиторий кампуса",
+              "Система бронирования занятий в спортзале",
+              "Трекер расходов",
+              "Виртуальный 3D-тур по Ботаю",
+              "Концепция смартфона ALEM"
+            ],
+            "subjectCount": 3,
+            "skillCount": 3,
+            "linksOnly": true,
+            "contact": [
+              [
+                "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+                "noreferrer"
+              ],
+              [
+                "https://github.com/damilushka2007-cpu",
+                "noreferrer"
+              ],
+              [
+                "https://t.me/Damilushka2007",
+                "noreferrer"
+              ]
+            ],
+            "noReplacement": true
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/ru/?i=1",
+          "file": "ru-mobile.png"
+        },
+        {
+          "viewport": {
+            "lang": "ru",
+            "width": 768,
+            "scrollWidth": 768,
+            "img": {
+              "width": 336,
+              "alt": "Портрет Amirlan Akhmetzhan",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-360.webp",
+              "box": {
+                "top": 507.15625,
+                "left": 216.171875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 200.96875,
+              "left": 30.71875
+            }
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/ru/?i=1"
+        },
+        {
+          "viewport": {
+            "lang": "ru",
+            "width": 1440,
+            "scrollWidth": 1440,
+            "img": {
+              "width": 336,
+              "alt": "Портрет Amirlan Akhmetzhan",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-360.webp",
+              "box": {
+                "top": 165.171875,
+                "left": 968.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 204.640625,
+              "left": 128
+            }
+          },
+          "source": {
+            "locale": "ru",
+            "charset": "UTF-8",
+            "title": "Amirlan Akhmetzhan — Портфолио",
+            "description": "Портфолио Amirlan Akhmetzhan, студента второго курса КБТУ по специальности «Информационные системы». Учебные проекты, достижения и карьерная цель.",
+            "canon": [
+              "https://amirlan-portfolio.free.nf/ru/"
+            ],
+            "links": [
+              [
+                "kk",
+                "https://amirlan-portfolio.free.nf/"
+              ],
+              [
+                "ru",
+                "https://amirlan-portfolio.free.nf/ru/"
+              ],
+              [
+                "en",
+                "https://amirlan-portfolio.free.nf/en/"
+              ],
+              [
+                "x-default",
+                "https://amirlan-portfolio.free.nf/"
+              ]
+            ],
+            "active": "ru",
+            "headings": [
+              "Обо мне",
+              "Образование",
+              "Проекты",
+              "Планы на будущее",
+              "Контакты"
+            ],
+            "projects": [
+              "Проверка доступности аудиторий кампуса",
+              "Система бронирования занятий в спортзале",
+              "Трекер расходов",
+              "Виртуальный 3D-тур по Ботаю",
+              "Концепция смартфона ALEM"
+            ],
+            "subjectCount": 3,
+            "skillCount": 3,
+            "linksOnly": true,
+            "contact": [
+              [
+                "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+                "noreferrer"
+              ],
+              [
+                "https://github.com/damilushka2007-cpu",
+                "noreferrer"
+              ],
+              [
+                "https://t.me/Damilushka2007",
+                "noreferrer"
+              ]
+            ],
+            "noReplacement": true
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/ru/?i=1",
+          "file": "ru-desktop.png"
+        }
+      ]
+    },
+    {
+      "name": "TC-10/15 hosted ru",
+      "status": "PASS",
+      "observed": {
+        "skipLinkFocus": {
+          "style": "solid",
+          "width": "3px"
+        },
+        "axe": "4.14.0",
+        "violations": [],
+        "manualContrast": [
+          "color-contrast"
+        ],
+        "text200PercentNoOverflow": true,
+        "reducedMotionScroll": "auto"
+      }
+    },
+    {
+      "name": "TC-03/06/07/09/14 hosted en",
+      "status": "PASS",
+      "observed": [
+        {
+          "viewport": {
+            "lang": "en",
+            "width": 320,
+            "scrollWidth": 320,
+            "img": {
+              "width": 272,
+              "alt": "Portrait of Amirlan Akhmetzhan",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-720.webp",
+              "box": {
+                "top": 527.796875,
+                "left": 24.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 251.65625,
+              "left": 16
+            }
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/en/?i=1"
+        },
+        {
+          "viewport": {
+            "lang": "en",
+            "width": 390,
+            "scrollWidth": 390,
+            "img": {
+              "width": 336,
+              "alt": "Portrait of Amirlan Akhmetzhan",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-720.webp",
+              "box": {
+                "top": 527.796875,
+                "left": 27.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 251.65625,
+              "left": 16
+            }
+          },
+          "source": {
+            "locale": "en",
+            "charset": "UTF-8",
+            "title": "Amirlan Akhmetzhan — Portfolio",
+            "description": "Portfolio of Amirlan Akhmetzhan, a second-year Information Systems student at KBTU. Academic projects, achievements, and career goal.",
+            "canon": [
+              "https://amirlan-portfolio.free.nf/en/"
+            ],
+            "links": [
+              [
+                "kk",
+                "https://amirlan-portfolio.free.nf/"
+              ],
+              [
+                "ru",
+                "https://amirlan-portfolio.free.nf/ru/"
+              ],
+              [
+                "en",
+                "https://amirlan-portfolio.free.nf/en/"
+              ],
+              [
+                "x-default",
+                "https://amirlan-portfolio.free.nf/"
+              ]
+            ],
+            "active": "en",
+            "headings": [
+              "About",
+              "Education",
+              "Projects",
+              "Future Plans",
+              "Contact"
+            ],
+            "projects": [
+              "Smart Campus Room Availability Checker",
+              "Gym Booking System",
+              "Expense Tracker",
+              "Botai 3D Virtual Tour",
+              "ALEM Smartphone Concept"
+            ],
+            "subjectCount": 3,
+            "skillCount": 3,
+            "linksOnly": true,
+            "contact": [
+              [
+                "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+                "noreferrer"
+              ],
+              [
+                "https://github.com/damilushka2007-cpu",
+                "noreferrer"
+              ],
+              [
+                "https://t.me/Damilushka2007",
+                "noreferrer"
+              ]
+            ],
+            "noReplacement": true
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/en/?i=1",
+          "file": "en-mobile.png"
+        },
+        {
+          "viewport": {
+            "lang": "en",
+            "width": 768,
+            "scrollWidth": 768,
+            "img": {
+              "width": 336,
+              "alt": "Portrait of Amirlan Akhmetzhan",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-360.webp",
+              "box": {
+                "top": 480.28125,
+                "left": 216.171875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 200.96875,
+              "left": 30.71875
+            }
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/en/?i=1"
+        },
+        {
+          "viewport": {
+            "lang": "en",
+            "width": 1440,
+            "scrollWidth": 1440,
+            "img": {
+              "width": 336,
+              "alt": "Portrait of Amirlan Akhmetzhan",
+              "url": "https://amirlan-portfolio.free.nf/assets/img/portrait-360.webp",
+              "box": {
+                "top": 165.171875,
+                "left": 968.1875
+              }
+            },
+            "focusable": true,
+            "heading": "Amirlan Akhmetzhan",
+            "textPosition": {
+              "top": 221.28125,
+              "left": 128
+            }
+          },
+          "source": {
+            "locale": "en",
+            "charset": "UTF-8",
+            "title": "Amirlan Akhmetzhan — Portfolio",
+            "description": "Portfolio of Amirlan Akhmetzhan, a second-year Information Systems student at KBTU. Academic projects, achievements, and career goal.",
+            "canon": [
+              "https://amirlan-portfolio.free.nf/en/"
+            ],
+            "links": [
+              [
+                "kk",
+                "https://amirlan-portfolio.free.nf/"
+              ],
+              [
+                "ru",
+                "https://amirlan-portfolio.free.nf/ru/"
+              ],
+              [
+                "en",
+                "https://amirlan-portfolio.free.nf/en/"
+              ],
+              [
+                "x-default",
+                "https://amirlan-portfolio.free.nf/"
+              ]
+            ],
+            "active": "en",
+            "headings": [
+              "About",
+              "Education",
+              "Projects",
+              "Future Plans",
+              "Contact"
+            ],
+            "projects": [
+              "Smart Campus Room Availability Checker",
+              "Gym Booking System",
+              "Expense Tracker",
+              "Botai 3D Virtual Tour",
+              "ALEM Smartphone Concept"
+            ],
+            "subjectCount": 3,
+            "skillCount": 3,
+            "linksOnly": true,
+            "contact": [
+              [
+                "https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452",
+                "noreferrer"
+              ],
+              [
+                "https://github.com/damilushka2007-cpu",
+                "noreferrer"
+              ],
+              [
+                "https://t.me/Damilushka2007",
+                "noreferrer"
+              ]
+            ],
+            "noReplacement": true
+          },
+          "finalUrl": "https://amirlan-portfolio.free.nf/en/?i=1",
+          "file": "en-desktop.png"
+        }
+      ]
+    },
+    {
+      "name": "TC-10/15 hosted en",
+      "status": "PASS",
+      "observed": {
+        "skipLinkFocus": {
+          "style": "solid",
+          "width": "3px"
+        },
+        "axe": "4.14.0",
+        "violations": [],
+        "manualContrast": [
+          "color-contrast"
+        ],
+        "text200PercentNoOverflow": true,
+        "reducedMotionScroll": "auto"
+      }
+    },
+    {
+      "name": "TC-05/08/20/21 hosted journeys and provider expiry",
+      "status": "PASS",
+      "observed": {
+        "transitions": [
+          {
+            "from": "https://amirlan-portfolio.free.nf/?lang=kk#projects",
+            "to": "https://amirlan-portfolio.free.nf/ru/#projects"
+          },
+          {
+            "from": "https://amirlan-portfolio.free.nf/?lang=kk#projects",
+            "to": "https://amirlan-portfolio.free.nf/en/#projects"
+          },
+          {
+            "from": "https://amirlan-portfolio.free.nf/ru/#projects",
+            "to": "https://amirlan-portfolio.free.nf/?lang=kk#projects"
+          },
+          {
+            "from": "https://amirlan-portfolio.free.nf/ru/#projects",
+            "to": "https://amirlan-portfolio.free.nf/en/#projects"
+          },
+          {
+            "from": "https://amirlan-portfolio.free.nf/en/#projects",
+            "to": "https://amirlan-portfolio.free.nf/?lang=kk#projects"
+          },
+          {
+            "from": "https://amirlan-portfolio.free.nf/en/#projects",
+            "to": "https://amirlan-portfolio.free.nf/ru/#projects"
+          }
+        ],
+        "anchors": [
+          {
+            "locale": "kk",
+            "ids": [
+              "#home",
+              "#about",
+              "#education",
+              "#projects",
+              "#future",
+              "#contact"
+            ]
+          },
+          {
+            "locale": "ru",
+            "ids": [
+              "#home",
+              "#about",
+              "#education",
+              "#projects",
+              "#future",
+              "#contact"
+            ]
+          },
+          {
+            "locale": "en",
+            "ids": [
+              "#home",
+              "#about",
+              "#education",
+              "#projects",
+              "#future",
+              "#contact"
+            ]
+          }
+        ],
+        "challengeExpiryControls": [
+          {
+            "saved": "ru",
+            "url": "https://amirlan-portfolio.free.nf/?i=1",
+            "observed": {
+              "lang": "kk",
+              "stored": "ru",
+              "referrer": "https://amirlan-portfolio.free.nf/",
+              "nav": "navigate"
+            },
+            "trace": [
+              {
+                "url": "https://amirlan-portfolio.free.nf/",
+                "status": 200,
+                "type": "document"
+              },
+              {
+                "url": "https://amirlan-portfolio.free.nf/aes.js",
+                "status": 200,
+                "type": "script"
+              },
+              {
+                "url": "https://amirlan-portfolio.free.nf/?i=1",
+                "status": 200,
+                "type": "document"
+              }
+            ]
+          },
+          {
+            "saved": "en",
+            "url": "https://amirlan-portfolio.free.nf/?i=1",
+            "observed": {
+              "lang": "kk",
+              "stored": "en",
+              "referrer": "https://amirlan-portfolio.free.nf/",
+              "nav": "navigate"
+            },
+            "trace": [
+              {
+                "url": "https://amirlan-portfolio.free.nf/",
+                "status": 200,
+                "type": "document"
+              },
+              {
+                "url": "https://amirlan-portfolio.free.nf/aes.js",
+                "status": 200,
+                "type": "script"
+              },
+              {
+                "url": "https://amirlan-portfolio.free.nf/?i=1",
+                "status": 200,
+                "type": "document"
+              }
+            ]
+          }
+        ],
+        "warmRootAndExplicitControls": "pass"
+      }
+    },
+    {
+      "name": "TC-12/21 hosted storage fallback",
+      "status": "PASS",
+      "observed": {
+        "onlySiteKey": "amirlan-portfolio.locale",
+        "invalid": "kk",
+        "cleared": "kk",
+        "denied": "explicit locale works; return lands in kk"
+      }
+    },
+    {
+      "name": "TC-11 signed-out destination observations",
+      "status": "FAIL",
+      "error": "page.goto: Navigation to \"https://amirlan-portfolio.free.nf/en/#contact\" is interrupted by another navigation to \"https://www.linkedin.com/in/akhmetzhan-amirlan-20152a452\"\nCall log:\n  - navigating to \"https://amirlan-portfolio.free.nf/en/#contact\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "name": "TC-17 Chrome hosted journeys",
+      "status": "FAIL",
+      "error": "page.waitForURL: Timeout 9000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"https://amirlan-portfolio.free.nf/?lang=kk#projects\" until \"load\"\n============================================================"
+    },
+    {
+      "name": "TC-16 hosted kk",
+      "status": "PASS",
+      "observed": {
+        "samples": [
+          {
+            "lcp": {
+              "ms": 1020,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/?lang=kk",
+            "transfer": 77171
+          },
+          {
+            "lcp": {
+              "ms": 1084,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/?lang=kk",
+            "transfer": 77171
+          },
+          {
+            "lcp": {
+              "ms": 972,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/?lang=kk",
+            "transfer": 77171
+          }
+        ],
+        "medianLcpMs": 1020,
+        "meets": true
+      }
+    },
+    {
+      "name": "TC-16 hosted ru",
+      "status": "PASS",
+      "observed": {
+        "samples": [
+          {
+            "lcp": {
+              "ms": 932,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/ru/",
+            "transfer": 77208
+          },
+          {
+            "lcp": {
+              "ms": 940,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/ru/",
+            "transfer": 77208
+          },
+          {
+            "lcp": {
+              "ms": 1000,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/ru/",
+            "transfer": 77208
+          }
+        ],
+        "medianLcpMs": 940,
+        "meets": true
+      }
+    },
+    {
+      "name": "TC-16 hosted en",
+      "status": "PASS",
+      "observed": {
+        "samples": [
+          {
+            "lcp": {
+              "ms": 1084,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/en/",
+            "transfer": 76603
+          },
+          {
+            "lcp": {
+              "ms": 1012,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/en/",
+            "transfer": 76603
+          },
+          {
+            "lcp": {
+              "ms": 1004,
+              "element": "IMG"
+            },
+            "url": "https://amirlan-portfolio.free.nf/en/",
+            "transfer": 76603
+          }
+        ],
+        "medianLcpMs": 1012,
+        "meets": true
+      }
+    },
+    {
+      "name": "TC-17 Edge hosted journeys",
+      "status": "FAIL",
+      "error": "page.waitForURL: Timeout 9000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"https://amirlan-portfolio.free.nf/?lang=kk#projects\" until \"load\"\n============================================================"
+    },
+    {
+      "name": "TC-17 Firefox hosted journeys",
+      "status": "FAIL",
+      "error": "page.waitForURL: Timeout 9000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"https://amirlan-portfolio.free.nf/?lang=kk#projects\" until \"load\"\n============================================================"
+    }
+  ],
+  "chrome": "158.0.8127.108",
+  "finished": "2026-12-05T10:45:35.086Z",
+  "collectorNotes": [
+    "This run observed the original live release da5a11e. Rows label collector execution, not the formal T8 result.",
+    "The separate contact retry replaced the interrupted browser navigation.",
+    "Desktop compatibility was rerun once the provider's first-visit query was accounted for.",
+    "The challenge-expiry trace records TC-21 FAIL on the original deployed JS. See redirect-regression.json for exact baseline and candidate controls."
+  ]
+}

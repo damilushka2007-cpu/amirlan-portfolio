@@ -1,6 +1,6 @@
 # InfinityFree HTTPS release procedure
 
-**Status** The package targets `https://amirlan-portfolio.free.nf`. The three document heads are ready. File Manager upload and hosted verification are pending.
+**Status** The uploaded release at `https://amirlan-portfolio.free.nf` passed the T8 metadata, performance, and HTTPS checks. Re-upload of the provider-redirect fix and its public retest are pending. [Deployment record](deployment.md)
 
 ## Release contents
 

@@ -4,7 +4,7 @@
 **Subject** The current local `site/` tree with the approved portrait, plus the first usable archive for the portrait-withheld and restore checks.  
 **Result** 21 planned cases assessed. **11 PASS, 2 FAIL, 8 BLOCKED, 0 NOT RUN.** The 43 passing browser subchecks include local portions of formally blocked cases. No application fixes were applied.
 
-These figures describe the original T6 run. The [debugging report](debugging.md) records the later fixes and regression checks.
+These figures describe the original T6 run. The [debugging report](debugging.md) records the later fixes and regression checks. The [T8 hosted testing](#t8-hosted-testing) section records the current release status.
 
 ## Environment and method
 
@@ -84,3 +84,44 @@ The six PNGs are full-page Chrome captures. The [portrait-withheld capture](test
   Run `python docs/testing-evidence/run-static.py` with lxml available. Both runners operate on loopback and keep dependencies outside the website.
 
 The [security review](security-review.md) and [defect log](defect-log.md) retain the findings for debugging and CP-04. The [traceability matrix](traceability.md) records the status of every test.
+
+## T8 hosted testing
+
+**Run date** 2026-12-05, Asia/Qyzylorda. **Public release tested** `da5a11e`. **Result** **15 PASS, 1 FAIL, 5 BLOCKED, 0 NOT RUN** across the 21 formal cases. TC-07, TC-16, and TC-19 passed on HTTPS. TC-21 moved from local PASS to hosted FAIL after the provider redirect defect was reproduced. The candidate fix passed a browser override test against the live provider. The public retest awaits upload. [Deployment record](deployment.md) · [Traceability](traceability.md#acceptance-and-test-matrix)
+
+| Previously blocked case | Hosted observation | Result |
+| --- | --- | --- |
+| TC-03 Projects and learning areas | Five distinct project cards, three learning areas, and three skills appeared in every locale. The owner has yet to validate the descriptions against project evidence. | **BLOCKED** |
+| TC-06 Translation review | All three locale documents rendered with the expected language, localized metadata and labels. The 64-key static check passed. Owner review of meaning and accuracy remains open. | **BLOCKED** |
+| TC-07 Hosted metadata and UTF-8 | All three pages returned UTF-8 HTML and displayed localized text. Each had one exact self-canonical, four reciprocal absolute HTTPS alternates, and the correct `x-default`. The three response bodies matched the release. | **PASS** |
+| TC-08 Navigation and participant | Each locale’s six primary section links resolved by keyboard. All six language transitions worked. The consenting independent participant session has yet to run. | **BLOCKED** |
+| TC-11 External contacts | All nine keyboard activations reached the approved destinations in the browser route check without referrers. Signed-out GitHub and Telegram showed the intended public profiles or username. LinkedIn returned HTTP 999 before its sign-in wall, leaving the profile identity unverified. | **BLOCKED** |
+| TC-16 Hosted performance | Nine cold-cache mobile-profile samples after provider validation met both targets. The initial provider challenge was logged separately. | **PASS** |
+| TC-17 Browser compatibility | Three journeys each passed in Chrome 158.0.8127.108, Edge 158.0.4370.45, and Firefox 159.0. Cold JavaScript-disabled visits hit provider validation. Native links worked with JavaScript off after browser validation. Real iOS Safari and Android Chrome coverage remains open. | **BLOCKED** |
+| TC-19 HTTPS and release files | Public Chrome accepted the certificate and reported TLS 1.3. The three pages and five assets returned HTTP 200 and matched the eight-file release manifest. All observed portfolio requests used HTTPS. Private File Manager access was outside this check. | **PASS** |
+
+Source observations, raw checks, and timings are in [hosted-results.json](testing-evidence/t8/hosted-results.json). [Contact retry](testing-evidence/t8/profile-results.json) and [desktop compatibility retry](testing-evidence/t8/compatibility.json) supersede the corresponding first-run harness errors. The provider-expiry result is recorded separately as the TC-21 product failure in the [focused before-and-after trace](testing-evidence/t8/redirect-regression.json).
+
+### Hosted regression details
+
+- **Layout and accessibility.** All 12 locale/viewport combinations at 320, 390, 768 and 1440 CSS px had no horizontal overflow. Portraits loaded with the localized alt text. Each desktop locale passed skip-link focus and activation, visible 3 px focus, 200% text resizing, and reduced-motion scroll checks. Axe 4.14.0 found zero violations and left its gradient contrast rule for manual assessment. The prior manual contrast samples remain applicable because the hosted CSS matched the tested release.
+- **Switching and storage.** All six locale pairs preserved the Projects fragment and passed reload and Back. Unknown fragments recovered. The normal return path, explicit Kazakh, other queries, invalid or cleared storage, and denied storage behaved as expected. On two cache-disabled revalidations, after removing only `__test`, InfinityFree returned `/?i=1` and left the UI in Kazakh while `ru` or `en` remained in storage. The replacement script restored both saved choices when supplied only to the test browser. Explicit queries, fragments, reload, and Back passed in the before-and-after check.
+- **Performance.** Playwright used a 390 × 844 touch viewport in Chrome, cache disabled, 150 ms latency, 200,000 B/s down, 93,750 B/s up, and 4× CPU slowdown. Provider validation preceded each sample. All nine LCP candidates were images. The separate first-visit desktop validation path took 1,724 ms until the portfolio was ready in that run.
+
+| Locale | LCP samples (ms) | Median LCP (ms) | First-party transfer per sample |
+| --- | --- | --- | --- |
+| Kazakh | 1,020 / 1,084 / 972 | 1,020 | 77,171 bytes |
+| Russian | 932 / 940 / 1,000 | 940 | 77,208 bytes |
+| English | 1,084 / 1,012 / 1,004 | 1,012 | 76,603 bytes |
+
+### Hosted screenshots
+
+Full-page captures from the public release were taken in Chrome at 1440 CSS px desktop and 390 CSS px touch-mobile viewport. The mobile screenshots are emulated viewport evidence.
+
+| Locale | Desktop | Mobile |
+| --- | --- | --- |
+| Kazakh | [Screenshot](testing-evidence/t8/kk-desktop.png) | [Screenshot](testing-evidence/t8/kk-mobile.png) |
+| Russian | [Screenshot](testing-evidence/t8/ru-desktop.png) | [Screenshot](testing-evidence/t8/ru-mobile.png) |
+| English | [Screenshot](testing-evidence/t8/en-desktop.png) | [Screenshot](testing-evidence/t8/en-mobile.png) |
+
+The [owner and participant checklist](ai-code-review.md#owner-and-participant-checklist) remains open. Form submission is still not applicable to the links-only release, pending CP-01 teacher confirmation.
